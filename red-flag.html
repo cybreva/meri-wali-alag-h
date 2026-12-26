@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Flag Analyzer & Toxicity Audit | Meri Wali Alag H</title>
+  <meta name="description" content="Audit partner behavioral habits across ghosting latency, gaslighting frequency, backup rosters, and effort balance to compute a weighted toxicity score." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://meriwalialagh.vercel.app/red-flag.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meri Wali Alag H" />
+  <meta property="og:title" content="Red Flag Analyzer & Toxicity Audit | Meri Wali Alag H" />
+  <meta property="og:description" content="Audit partner behavioral habits across ghosting latency, gaslighting frequency, backup rosters, and effort balance to compute a weighted toxicity score." />
+  <meta property="og:url" content="https://meriwalialagh.vercel.app/red-flag.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Red Flag Analyzer & Toxicity Audit | Meri Wali Alag H" />
+  <meta name="twitter:description" content="Audit partner behavioral habits across ghosting latency, gaslighting frequency, backup rosters, and effort balance to compute a weighted toxicity score." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Red Flag Analyzer - Meri Wali Alag H",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "All",
+    "url": "https://meriwalialagh.vercel.app/red-flag.html",
+    "description": "Behavioral telemetry and partner toxicity audit tool with 4-axis breakdown and downloadable PNG incident report."
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="suite.css" />
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-[#DC2626] selection:text-white">
+
+  <!-- Mobile Right-Side Drawer Toggle -->
+  <div class="lg:hidden fixed top-0 right-0 z-50 p-3">
+    <button type="button" id="mobile-nav-toggle" aria-label="Toggle Navigation"
+      class="bg-[#121215] border border-[#3F3F46] text-[#F4F4F5] font-mono-tech text-xs font-bold px-3 py-2 uppercase tracking-wider">
+      MENU [+]
+    </button>
+  </div>
+
+  <!-- Right-Side Fixed Navigation Rail -->
+  <aside id="right-nav-rail" class="right-nav-rail" aria-label="Primary Suite Navigation">
+    <div>
+      <div class="p-4 border-b border-[#27272A] bg-[#09090B]">
+        <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[#DC2626] font-bold">
+          SATIRE RISK SUITE
+        </div>
+        <a href="index.html" class="block font-mono-tech text-base font-extrabold tracking-tight text-[#F4F4F5] mt-1 no-underline">
+          MERI WALI ALAG H
+        </a>
+        <div class="font-mono-tech text-[10px] text-[#71717A] mt-1">
+          CLIENT-SIDE ENGINE // 0 API
+        </div>
+      </div>
+      <nav class="flex flex-col">
+        
+        <a href="index.html" class="nav-link-item">
+          <span>00 // SUITE HUB</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">HOME</span>
+        </a>
+        <a href="red-flag.html" class="nav-link-item active">
+          <span>01 // RED FLAG AUDIT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">TOXICITY</span>
+        </a>
+        <a href="body-count.html" class="nav-link-item">
+          <span>02 // BODY COUNT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">LEDGER</span>
+        </a>
+        <a href="dowry.html" class="nav-link-item">
+          <span>03 // DOWRY RATE</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">IPC 498A</span>
+        </a>
+        <a href="alimony.html" class="nav-link-item">
+          <span>04 // ALIMONY CALC</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DAMAGE</span>
+        </a>
+        <a href="methodology.html" class="nav-link-item">
+          <span>05 // METHODOLOGY</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DOCS</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-[#27272A] bg-[#09090B] space-y-2">
+      <div class="font-mono-tech text-[10px] text-[#A1A1AA] uppercase">
+        PRIVACY GUARANTEE
+      </div>
+      <p class="font-mono-tech text-[11px] text-[#71717A] leading-relaxed">
+        All calculations execute locally in browser memory. Zero cookies, zero tracking, zero server uploads.
+      </p>
+    </div>
+  </aside>
+
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-nav-toggle');
+      const rail = document.getElementById('right-nav-rail');
+      if (toggleBtn && rail) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = rail.classList.toggle('open');
+          toggleBtn.textContent = isOpen ? 'CLOSE [X]' : 'MENU [+]';
+        });
+      }
+    })();
+  </script>
+
+
+  <!-- Toast Banner -->
+  <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <main class="max-w-5xl w-full mx-auto px-4 sm:px-8 py-8 space-y-6">
+
+    <!-- Top Status Bar -->
+    <div class="border border-[#27272A] bg-[#121215] px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="font-mono-tech text-xs font-extrabold tracking-wider text-[#F4F4F5]">
+          MOD_01 // RED FLAG &amp; TOXICITY AUDIT ENGINE
+        </div>
+        <div class="font-mono-tech text-[11px] text-[#71717A]">
+          PART OF MERI WALI ALAG H SUITE
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 bg-[#09090B] border border-[#27272A] px-3 py-1.5">
+        <div class="text-right">
+          <div class="font-mono-tech text-[10px] uppercase text-[#71717A]">LIVE SIGNAL THREAT</div>
+          <div class="flex items-center gap-2">
+            <span id="live-score-text" class="font-mono-tech text-sm font-bold text-[#16A34A]">0%</span>
+            <span id="live-tier-pill" class="font-mono-tech text-[10px] px-1.5 py-0.5 bg-[#121215] text-[#16A34A] border border-[#27272A]">
+              NOMINAL
+            </span>
+          </div>
+        </div>
+        <div class="w-20 h-2 bg-[#121215] border border-[#27272A] overflow-hidden">
+          <div id="live-score-bar" class="h-full bg-[#16A34A]" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header & Target Intake -->
+    <section class="border border-[#27272A] bg-[#121215] p-5 sm:p-6 space-y-5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="font-mono-tech text-xs text-[#DC2626] font-bold uppercase">
+            [BEHAVIORAL TELEMETRY SCANNER]
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F4F4F5]">
+            Partner Behavioral &amp; Toxicity Audit
+          </h1>
+          <p class="text-sm text-[#A1A1AA] max-w-2xl">
+            Mark observed digital habits, accountability deflections, and loyalty anomalies below. The heuristic engine computes weighted hazard scores across four behavioral axes.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="btn-preset-toxic" class="font-mono-tech text-xs font-bold uppercase px-3.5 py-2.5 bg-[#09090B] hover:bg-[#DC2626] text-[#F4F4F5] border border-[#DC2626] transition cursor-pointer">
+            LOAD SAMPLE CASE
+          </button>
+          <button type="button" id="btn-reset-top" class="font-mono-tech text-xs font-bold uppercase px-3.5 py-2.5 bg-[#09090B] hover:bg-[#18181C] text-[#A1A1AA] border border-[#27272A] transition cursor-pointer">
+            RESET
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-[#27272A] grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <label for="target-alias" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+            Target Alias / Handle
+          </label>
+          <input type="text" id="target-alias" placeholder="Subject_01" maxlength="28"
+            class="w-full bg-[#09090B] border border-[#27272A] focus:border-[#F4F4F5] px-3 py-2.5 font-mono-tech text-sm text-[#F4F4F5] placeholder-[#71717A] focus:outline-none" />
+        </div>
+
+        <div>
+          <label for="rel-duration" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+            Exposure Duration
+          </label>
+          <select id="rel-duration" class="w-full bg-[#09090B] border border-[#27272A] focus:border-[#F4F4F5] px-3 py-2.5 font-mono-tech text-sm text-[#F4F4F5] focus:outline-none cursor-pointer">
+            <option value="situationship" data-mult="1.08">Situationship / Talking Stage (+8% Hazard)</option>
+            <option value="under6m" data-mult="1.0" selected>Under 6 Months (Mask Phase)</option>
+            <option value="1to2y" data-mult="1.05">1 to 2 Years (Sunk Cost Territory)</option>
+            <option value="delusional" data-mult="1.12">Long-Term Denial ("I can fix them")</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col justify-end">
+          <div class="bg-[#09090B] border border-[#27272A] px-3.5 py-2.5 flex items-center justify-between">
+            <div>
+              <span class="block font-mono-tech text-[10px] text-[#71717A] uppercase">SIGNALS FLAGGED</span>
+              <span id="flagged-count-display" class="font-mono-tech text-sm font-bold text-[#F4F4F5]">0 / 17 Indicators</span>
+            </div>
+            <span class="font-mono-tech text-[10px] text-[#A1A1AA] border border-[#27272A] px-2 py-1">
+              LOCAL
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Weighted Audit Modules -->
+    <form id="audit-form" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+      <!-- MOD 01 -->
+      <div class="bg-[#121215] border border-[#27272A] p-5 space-y-4">
+        <div class="flex items-center justify-between pb-3 border-b border-[#27272A]">
+          <div class="flex items-center gap-2">
+            <span class="font-mono-tech text-xs font-bold px-2 py-0.5 bg-[#09090B] text-[#DC2626] border border-[#DC2626]">MOD_01</span>
+            <h2 class="font-bold text-base text-[#F4F4F5]">Digital Footprint &amp; Ghosting Latency</h2>
+          </div>
+          <span id="mod1-score-badge" class="font-mono-tech text-xs text-[#A1A1AA]">0 pts</span>
+        </div>
+
+        <div class="bg-[#09090B] border border-[#27272A] p-3.5 space-y-2">
+          <div class="flex items-center justify-between">
+            <label for="latency-slider" class="font-mono-tech text-xs text-[#A1A1AA]">Avg. Seen-to-Reply Delay:</label>
+            <span id="latency-label" class="font-mono-tech text-xs font-bold text-[#16A34A]">Under 10 Mins</span>
+          </div>
+          <input type="range" id="latency-slider" min="0" max="4" step="1" value="0" class="sharp-slider" />
+          <div class="flex justify-between font-mono-tech text-[10px] text-[#71717A]">
+            <span>Mins</span>
+            <span>2-5 Hrs</span>
+            <span>12+ Hrs</span>
+            <span>Biz Days</span>
+            <span>Delivered+Active</span>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="ghosting" data-weight="7" data-label="Snap score increases while direct messages remain unanswered" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Snap score rises while ignoring messages</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Active on social feeds while leaving DMs unread (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="ghosting" data-weight="8" data-label="Selectively hides Instagram Stories or Close Friends list" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Hides Stories or Close Friends selectively</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Segmented audience visibility control (+8 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="ghosting" data-weight="5" data-label="Types for several minutes before sending one-word replies" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Types for minutes then sends "hmm" or "ok"</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Minimal conversational bandwidth (+5 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="ghosting" data-weight="6" data-label="Active online at 2 AM after claiming to have slept early" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Online at 2 AM after claiming "slept early"</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Timestamp contradiction anomaly (+6 pts)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- MOD 02 -->
+      <div class="bg-[#121215] border border-[#27272A] p-5 space-y-4">
+        <div class="flex items-center justify-between pb-3 border-b border-[#27272A]">
+          <div class="flex items-center gap-2">
+            <span class="font-mono-tech text-xs font-bold px-2 py-0.5 bg-[#09090B] text-[#DC2626] border border-[#DC2626]">MOD_02</span>
+            <h2 class="font-bold text-base text-[#F4F4F5]">Accountability &amp; Gaslighting Index</h2>
+          </div>
+          <span id="mod2-score-badge" class="font-mono-tech text-xs text-[#A1A1AA]">0 pts</span>
+        </div>
+
+        <div class="space-y-2">
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="manipulation" data-weight="9" data-label="Reverses blame so you apologize for their mistake" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Turns their mistake into your apology</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Ulta Chor Kotwal Ko Daante deflection (+9 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="manipulation" data-weight="7" data-label="Uses 'Tum overthink kar rahe ho' when confronted with facts" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Default defense: "Tum overthink kar rahe ho"</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Invalidates pattern recognition (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="manipulation" data-weight="7" data-label="Labels every single ex-partner as 'crazy' or 'toxic'" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Calls every past ex "psycho" or "crazy"</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Zero accountability across prior history (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="manipulation" data-weight="6" data-label="Uses silent treatment instead of resolving disagreements" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Weaponizes silence after disagreements</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Stonewalling protocol during conflict (+6 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="manipulation" data-weight="6" data-label="Forwards private chat screenshots to external group chats" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Leaks private chat screenshots to group chats</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Third-party operational security breach (+6 pts)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- MOD 03 -->
+      <div class="bg-[#121215] border border-[#27272A] p-5 space-y-4">
+        <div class="flex items-center justify-between pb-3 border-b border-[#27272A]">
+          <div class="flex items-center gap-2">
+            <span class="font-mono-tech text-xs font-bold px-2 py-0.5 bg-[#09090B] text-[#DC2626] border border-[#DC2626]">MOD_03</span>
+            <h2 class="font-bold text-base text-[#F4F4F5]">Social &amp; Loyalty Telemetry</h2>
+          </div>
+          <span id="mod3-score-badge" class="font-mono-tech text-xs text-[#A1A1AA]">0 pts</span>
+        </div>
+
+        <div class="bg-[#09090B] border border-[#27272A] p-3.5 space-y-2">
+          <div class="flex items-center justify-between">
+            <label for="roster-slider" class="font-mono-tech text-xs text-[#A1A1AA]">"Just a Friend / Bhaiya-Didi" Roster:</label>
+            <span id="roster-label" class="font-mono-tech text-xs font-bold text-[#16A34A]">0 Backups</span>
+          </div>
+          <input type="range" id="roster-slider" min="0" max="10" step="1" value="0" class="sharp-slider" />
+          <div class="flex justify-between font-mono-tech text-[10px] text-[#71717A]">
+            <span>0</span>
+            <span>2</span>
+            <span>5 (Bench)</span>
+            <span>8</span>
+            <span>10+ (Full Squad)</span>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="loyalty" data-weight="8" data-label="Hides relationship publicly under 'private not secret' excuse" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Hides relationship ("private not secret")</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Preserves single-status market liquidity (+8 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="loyalty" data-weight="7" data-label="Actively follows and likes ex-partner posts" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Still follows and likes ex's posts</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Legacy connection remains active (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="loyalty" data-weight="7" data-label="Keeps phone screen face-down with Do Not Disturb locked" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Phone always face-down with DND enabled</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Strict notification concealment (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="loyalty" data-weight="6" data-label="Flirts with acquaintances for external validation" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Flirts with others for "harmless validation"</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">External attention farming (+6 pts)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- MOD 04 -->
+      <div class="bg-[#121215] border border-[#27272A] p-5 space-y-4">
+        <div class="flex items-center justify-between pb-3 border-b border-[#27272A]">
+          <div class="flex items-center gap-2">
+            <span class="font-mono-tech text-xs font-bold px-2 py-0.5 bg-[#09090B] text-[#DC2626] border border-[#DC2626]">MOD_04</span>
+            <h2 class="font-bold text-base text-[#F4F4F5]">Effort, Delusion &amp; Balance</h2>
+          </div>
+          <span id="mod4-score-badge" class="font-mono-tech text-xs text-[#A1A1AA]">0 pts</span>
+        </div>
+
+        <div class="space-y-2">
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="delusion" data-weight="7" data-label="Zero planning reciprocity while expecting full logistics" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Zero effort return (you plan everything)</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">One-sided logistics and snack freeloading (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="delusion" data-weight="6" data-label="Sends dry 'HBD' text on birthdays or milestones" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Sends dry "HBD" text on birthdays</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Minimum viable acknowledgment (+6 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="delusion" data-weight="7" data-label="Posts indirect cryptic Instagram stories instead of communicating" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Posts cryptic Insta stories instead of talking</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Indirect conflict broadcasting (+7 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="delusion" data-weight="8" data-label="Demands royal treatment with zero reciprocity" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Expects royal treatment with zero reciprocity</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Entitlement asymmetry (+8 pts)</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-3 p-2.5 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] cursor-pointer">
+            <input type="checkbox" class="sharp-check mt-0.5 audit-flag" data-category="delusion" data-weight="5" data-label="Initiates contact strictly after 11 PM when bored" />
+            <div class="text-sm">
+              <span class="text-[#F4F4F5] font-medium block">Only texts "wyd?" after 11 PM when bored</span>
+              <span class="font-mono-tech text-[11px] text-[#71717A]">Convenience-only communication schedule (+5 pts)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+    </form>
+
+    <!-- Execute Button -->
+    <div class="flex flex-col items-center justify-center pt-2">
+      <button type="button" id="btn-execute-audit"
+        class="w-full sm:w-auto min-w-[300px] bg-[#DC2626] hover:bg-[#B91C1C] text-white font-mono-tech font-extrabold text-sm tracking-wider uppercase px-8 py-4 border border-[#DC2626] transition cursor-pointer">
+        EXECUTE TOXICITY AUDIT
+      </button>
+      <p class="font-mono-tech text-[11px] text-[#71717A] mt-2">
+        CLIENT-SIDE HEURISTIC SCAN // ZERO DATA STORED
+      </p>
+    </div>
+
+    <!-- Scan Terminal -->
+    <section id="scan-terminal" class="hidden bg-[#09090B] border border-[#DC2626] p-6 font-mono-tech text-xs space-y-2">
+      <div class="flex items-center justify-between text-[#DC2626] border-b border-[#27272A] pb-2 mb-3">
+        <span>[FORENSIC_SCAN_IN_PROGRESS]</span>
+        <span id="scan-percent">0%</span>
+      </div>
+      <div id="scan-logs" class="space-y-1.5 text-[#A1A1AA] min-h-[84px]"></div>
+      <div class="w-full h-2 bg-[#121215] border border-[#27272A] overflow-hidden mt-3">
+        <div id="scan-progress-bar" class="h-full bg-[#DC2626]" style="width: 0%"></div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results-section" class="hidden space-y-6 pt-2">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left Diagnostic Card -->
+        <div class="lg:col-span-7 bg-[#121215] border border-[#27272A] p-6 space-y-6">
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-[#27272A] pb-4">
+            <div>
+              <div class="font-mono-tech text-xs text-[#A1A1AA]">
+                CASE ID: <span id="res-case-id" class="text-[#F4F4F5]">#RF-8492</span> // TARGET: <span id="res-target-name" class="text-[#DC2626] font-bold">SUBJECT_01</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#F4F4F5] mt-1">
+                Forensic Toxicity Verdict
+              </h2>
+            </div>
+
+            <div id="res-tier-badge" class="font-mono-tech text-xs font-bold px-3 py-1.5 border border-[#DC2626] text-[#DC2626] bg-[#09090B]">
+              WALKING RED FLAG
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center bg-[#09090B] border border-[#27272A] p-4">
+            <div class="space-y-1">
+              <div class="font-mono-tech text-[10px] text-[#71717A] uppercase">OVERALL TOXICITY INDEX</div>
+              <div id="res-score-big" class="font-mono-tech text-4xl font-extrabold text-[#DC2626]">0%</div>
+              <div id="res-tier-title" class="text-base font-extrabold text-[#F4F4F5]">Chernobyl Lite</div>
+              <div id="res-drop-rate" class="font-mono-tech text-[11px] text-[#71717A]">Classification Tier</div>
+            </div>
+
+            <div class="sm:border-l sm:border-[#27272A] sm:pl-4 space-y-2.5">
+              <div>
+                <span class="block font-mono-tech text-[10px] uppercase text-[#71717A]">EMOTIONAL SURVIVAL ODDS</span>
+                <span id="res-survival" class="font-mono-tech text-lg font-bold text-[#16A34A]">18.4%</span>
+              </div>
+              <div>
+                <span class="block font-mono-tech text-[10px] uppercase text-[#71717A]">PRIMARY THREAT VECTOR</span>
+                <span id="res-primary-vector" class="font-mono-tech text-xs font-semibold text-[#F4F4F5]">
+                  Accountability &amp; Gaslighting
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Field Diagnosis Box -->
+          <div id="roast-box" class="bg-[#09090B] border-l-4 border-l-[#DC2626] border border-[#27272A] p-4 space-y-1.5">
+            <div class="font-mono-tech text-xs font-bold text-[#DC2626] uppercase">
+              SYSTEM DIAGNOSIS &amp; COUNTERMEASURE
+            </div>
+            <p id="res-roast-text" class="text-sm text-[#F4F4F5] font-medium leading-relaxed">
+              Diagnosis loading...
+            </p>
+            <p id="res-countermeasure" class="font-mono-tech text-xs text-[#A1A1AA] pt-1">
+              Countermeasure: Deploy firewall.
+            </p>
+          </div>
+
+          <!-- 4-Axis Breakdown -->
+          <div class="space-y-3">
+            <h3 class="font-mono-tech text-xs uppercase tracking-wider text-[#A1A1AA]">
+              4-AXIS BEHAVIORAL TELEMETRY
+            </h3>
+
+            <div>
+              <div class="flex justify-between font-mono-tech text-xs mb-1">
+                <span class="text-[#A1A1AA]">01. Ghosting &amp; Digital Latency</span>
+                <span id="axis-ghosting-val" class="text-[#F4F4F5] font-bold">0%</span>
+              </div>
+              <div class="w-full h-2 bg-[#09090B] border border-[#27272A] overflow-hidden">
+                <div id="axis-ghosting-bar" class="h-full bg-[#DC2626]" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono-tech text-xs mb-1">
+                <span class="text-[#A1A1AA]">02. Manipulation &amp; Gaslighting Index</span>
+                <span id="axis-manipulation-val" class="text-[#F4F4F5] font-bold">0%</span>
+              </div>
+              <div class="w-full h-2 bg-[#09090B] border border-[#27272A] overflow-hidden">
+                <div id="axis-manipulation-bar" class="h-full bg-[#DC2626]" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono-tech text-xs mb-1">
+                <span class="text-[#A1A1AA]">03. Loyalty Breach &amp; Roster Risk</span>
+                <span id="axis-loyalty-val" class="text-[#F4F4F5] font-bold">0%</span>
+              </div>
+              <div class="w-full h-2 bg-[#09090B] border border-[#27272A] overflow-hidden">
+                <div id="axis-loyalty-bar" class="h-full bg-[#DC2626]" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono-tech text-xs mb-1">
+                <span class="text-[#A1A1AA]">04. Delusion &amp; Effort Asymmetry</span>
+                <span id="axis-delusion-val" class="text-[#F4F4F5] font-bold">0%</span>
+              </div>
+              <div class="w-full h-2 bg-[#09090B] border border-[#27272A] overflow-hidden">
+                <div id="axis-delusion-bar" class="h-full bg-[#DC2626]" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-[#27272A]">
+            <h3 class="font-mono-tech text-xs uppercase tracking-wider text-[#A1A1AA] mb-2">
+              DETECTED RED FLAG SIGNATURES
+            </h3>
+            <ul id="res-flags-list" class="space-y-1.5 font-mono-tech text-xs text-[#F4F4F5]"></ul>
+          </div>
+        </div>
+
+        <!-- Right Export Receipt -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center justify-between font-mono-tech text-xs">
+            <span class="text-[#A1A1AA] uppercase">INCIDENT RECEIPT</span>
+            <span class="text-[#F4F4F5]">9:16 PNG EXPORT</span>
+          </div>
+
+          <div class="bg-[#121215] border border-[#3F3F46] p-5 font-mono-tech space-y-4">
+            <div class="flex items-center justify-between border-b border-dashed border-[#3F3F46] pb-3">
+              <div>
+                <div class="text-[10px] text-[#71717A] tracking-widest">MERI WALI ALAG H</div>
+                <div class="text-sm font-extrabold text-[#F4F4F5]">RED FLAG AUDIT</div>
+              </div>
+              <div class="text-right text-[10px] text-[#A1A1AA]">
+                <div id="rec-date">2026-11-27</div>
+                <div id="rec-id">#RF-8492</div>
+              </div>
+            </div>
+
+            <div class="bg-[#09090B] border border-[#27272A] p-4 text-center space-y-1">
+              <div class="text-[10px] text-[#71717A] uppercase">SUBJECT HANDLE</div>
+              <div id="rec-target" class="text-base font-bold text-[#F4F4F5] truncate">SUBJECT_01</div>
+              <div class="pt-2">
+                <span id="rec-score" class="text-4xl font-extrabold text-[#DC2626]">0%</span>
+                <span class="block text-[10px] text-[#A1A1AA] tracking-widest mt-0.5">TOXICITY SCORE</span>
+              </div>
+              <div class="pt-2">
+                <span id="rec-tier" class="inline-block text-[11px] font-bold px-2.5 py-0.5 bg-[#121215] text-[#DC2626] border border-[#DC2626]">
+                  WALKING RED FLAG
+                </span>
+              </div>
+            </div>
+
+            <div class="space-y-1.5 text-xs">
+              <div class="flex justify-between text-[#A1A1AA]">
+                <span>SURVIVAL ODDS:</span>
+                <span id="rec-survival" class="text-[#16A34A] font-bold">18.4%</span>
+              </div>
+              <div class="flex justify-between text-[#A1A1AA]">
+                <span>PRIMARY VECTOR:</span>
+                <span id="rec-vector" class="text-[#F4F4F5] font-semibold">GASLIGHTING</span>
+              </div>
+            </div>
+
+            <div class="border-t border-dashed border-[#3F3F46] pt-3 space-y-1.5">
+              <div class="text-[10px] text-[#71717A] uppercase">TOP DETECTED ANOMALIES:</div>
+              <div id="rec-top-flags" class="space-y-1 text-[11px] text-[#F4F4F5]"></div>
+            </div>
+
+            <div class="bg-[#09090B] border border-[#27272A] p-2.5 text-[11px] text-[#A1A1AA] leading-snug" id="rec-quote">
+              "Bhai relationship nahi, direct DFIR investigation chahiye."
+            </div>
+
+            <div class="border-t border-dashed border-[#3F3F46] pt-3 flex items-center justify-between text-[10px] text-[#71717A]">
+              <span>MERI WALI ALAG H</span>
+              <span>VERIFIED</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" id="btn-copy-summary"
+              class="w-full bg-[#121215] hover:bg-[#18181C] text-[#F4F4F5] font-mono-tech text-xs font-bold py-3 px-4 border border-[#3F3F46] transition cursor-pointer">
+              COPY TEXT SUMMARY
+            </button>
+
+            <button type="button" id="btn-download-png"
+              class="w-full bg-[#F4F4F5] hover:bg-white text-[#09090B] font-mono-tech text-xs font-extrabold py-3 px-4 border border-[#F4F4F5] transition cursor-pointer">
+              DOWNLOAD PNG
+            </button>
+          </div>
+
+          <button type="button" id="btn-reset-bottom"
+            class="w-full bg-[#09090B] hover:bg-[#121215] text-[#A1A1AA] hover:text-[#F4F4F5] font-mono-tech text-xs py-2.5 px-4 border border-[#27272A] transition cursor-pointer">
+            RESET AND AUDIT NEXT SUBJECT
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-[#27272A] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-tech text-xs text-[#71717A]">
+      <div>MERI WALI ALAG H // MOD_01 RED FLAG ANALYZER</div>
+      <a href="methodology.html" class="hover:text-[#F4F4F5] underline underline-offset-4">Scoring Weights &amp; Disclaimer</a>
+    </footer>
+  </main>
+
+  <canvas id="receipt-canvas" width="900" height="1350" class="hidden"></canvas>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const targetAliasInput = document.getElementById('target-alias');
+      const relDurationSelect = document.getElementById('rel-duration');
+      const latencySlider = document.getElementById('latency-slider');
+      const latencyLabel = document.getElementById('latency-label');
+      const rosterSlider = document.getElementById('roster-slider');
+      const rosterLabel = document.getElementById('roster-label');
+      const flagCheckboxes = Array.from(document.querySelectorAll('.audit-flag'));
+
+      const liveScoreText = document.getElementById('live-score-text');
+      const liveTierPill = document.getElementById('live-tier-pill');
+      const liveScoreBar = document.getElementById('live-score-bar');
+      const flaggedCountDisplay = document.getElementById('flagged-count-display');
+
+      const mod1Badge = document.getElementById('mod1-score-badge');
+      const mod2Badge = document.getElementById('mod2-score-badge');
+      const mod3Badge = document.getElementById('mod3-score-badge');
+      const mod4Badge = document.getElementById('mod4-score-badge');
+
+      const btnExecuteAudit = document.getElementById('btn-execute-audit');
+      const btnPresetToxic = document.getElementById('btn-preset-toxic');
+      const btnResetTop = document.getElementById('btn-reset-top');
+      const btnResetBottom = document.getElementById('btn-reset-bottom');
+      const btnCopySummary = document.getElementById('btn-copy-summary');
+      const btnDownloadPng = document.getElementById('btn-download-png');
+
+      const scanTerminal = document.getElementById('scan-terminal');
+      const scanLogs = document.getElementById('scan-logs');
+      const scanPercent = document.getElementById('scan-percent');
+      const scanProgressBar = document.getElementById('scan-progress-bar');
+      const resultsSection = document.getElementById('results-section');
+
+      const latencyLevels = [
+        { label: 'Under 10 Mins (Normal)', weight: 0, color: 'text-[#16A34A]', flagText: null },
+        { label: '2 - 5 Hours (Busy Excuse)', weight: 4, color: 'text-[#D97706]', flagText: '2-5 hr reply latency while posting stories' },
+        { label: '12+ Hours (Selective)', weight: 8, color: 'text-[#D97706]', flagText: '12+ hour ghosting intervals' },
+        { label: '2 - 3 Business Days', weight: 12, color: 'text-[#DC2626]', flagText: 'Replies in 2-3 business days' },
+        { label: 'Delivered + Active Online', weight: 15, color: 'text-[#DC2626]', flagText: 'Left on Delivered while actively posting online' }
+      ];
+
+      let latestAuditState = null;
+
+      function showToast(message, isError = false) {
+        const container = document.getElementById('toast-container');
+        const toast = document.createElement('div');
+        const borderClass = isError ? 'border-[#DC2626] text-[#DC2626]' : 'border-[#F4F4F5] text-[#F4F4F5]';
+        toast.className = `pointer-events-auto bg-[#121215] border ${borderClass} px-4 py-2.5 font-mono-tech text-xs`;
+        toast.textContent = message;
+        container.appendChild(toast);
+        setTimeout(() => toast.remove(), 2600);
+      }
+
+      function calculateTelemetry() {
+        const latencyIdx = parseInt(latencySlider.value, 10) || 0;
+        const latencyData = latencyLevels[latencyIdx];
+        const rosterCount = parseInt(rosterSlider.value, 10) || 0;
+        const rosterWeight = Math.min(14, Math.round(rosterCount * 1.4));
+
+        const catRaw = {
+          ghosting: latencyData.weight,
+          manipulation: 0,
+          loyalty: rosterWeight,
+          delusion: 0
+        };
+
+        const catMax = {
+          ghosting: 41,
+          manipulation: 35,
+          loyalty: 42,
+          delusion: 33
+        };
+
+        const activeFlags = [];
+
+        if (latencyData.flagText) {
+          activeFlags.push({ label: latencyData.flagText, weight: latencyData.weight, category: 'ghosting' });
+        }
+        if (rosterCount > 0) {
+          activeFlags.push({ label: `Maintains ${rosterCount} 'Just a Friend / Bhaiya-Didi' backups`, weight: rosterWeight, category: 'loyalty' });
+        }
+
+        let checkedCount = 0;
+        flagCheckboxes.forEach((cb) => {
+          if (cb.checked) {
+            checkedCount++;
+            const cat = cb.dataset.category;
+            const w = parseInt(cb.dataset.weight, 10) || 0;
+            catRaw[cat] += w;
+            activeFlags.push({ label: cb.dataset.label, weight: w, category: cat });
+          }
+        });
+
+        activeFlags.sort((a, b) => b.weight - a.weight);
+
+        const totalRaw = catRaw.ghosting + catRaw.manipulation + catRaw.loyalty + catRaw.delusion;
+        const totalMax = 151;
+        const selectedOption = relDurationSelect.options[relDurationSelect.selectedIndex];
+        const durationMult = parseFloat(selectedOption.dataset.mult || '1.0');
+
+        let normalizedScore = Math.round((totalRaw / totalMax) * 100 * durationMult);
+        normalizedScore = Math.max(0, Math.min(100, normalizedScore));
+
+        const axisPct = {
+          ghosting: Math.min(100, Math.round((catRaw.ghosting / catMax.ghosting) * 100)),
+          manipulation: Math.min(100, Math.round((catRaw.manipulation / catMax.manipulation) * 100)),
+          loyalty: Math.min(100, Math.round((catRaw.loyalty / catMax.loyalty) * 100)),
+          delusion: Math.min(100, Math.round((catRaw.delusion / catMax.delusion) * 100))
+        };
+
+        return { score: normalizedScore, catRaw, axisPct, activeFlags, checkedCount, latencyData, rosterCount };
+      }
+
+      function updateLivePreview() {
+        const data = calculateTelemetry();
+        latencyLabel.textContent = data.latencyData.label;
+        latencyLabel.className = `font-mono-tech text-xs font-bold ${data.latencyData.color}`;
+
+        if (data.rosterCount === 0) {
+          rosterLabel.textContent = '0 Backups (Clean)';
+          rosterLabel.className = 'font-mono-tech text-xs font-bold text-[#16A34A]';
+        } else if (data.rosterCount <= 3) {
+          rosterLabel.textContent = `${data.rosterCount} Backups`;
+          rosterLabel.className = 'font-mono-tech text-xs font-bold text-[#D97706]';
+        } else {
+          rosterLabel.textContent = `${data.rosterCount}+ Full Squad`;
+          rosterLabel.className = 'font-mono-tech text-xs font-bold text-[#DC2626]';
+        }
+
+        mod1Badge.textContent = `${data.catRaw.ghosting} pts`;
+        mod2Badge.textContent = `${data.catRaw.manipulation} pts`;
+        mod3Badge.textContent = `${data.catRaw.loyalty} pts`;
+        mod4Badge.textContent = `${data.catRaw.delusion} pts`;
+
+        flaggedCountDisplay.textContent = `${data.checkedCount} / ${flagCheckboxes.length} Indicators`;
+
+        const s = data.score;
+        liveScoreText.textContent = `${s}%`;
+        liveScoreBar.style.width = `${s}%`;
+
+        if (s <= 25) {
+          liveScoreText.className = 'font-mono-tech text-sm font-bold text-[#16A34A]';
+          liveScoreBar.className = 'h-full bg-[#16A34A]';
+          liveTierPill.textContent = 'GREEN FLAG';
+          liveTierPill.className = 'font-mono-tech text-[10px] px-1.5 py-0.5 bg-[#121215] text-[#16A34A] border border-[#27272A]';
+        } else if (s <= 55) {
+          liveScoreText.className = 'font-mono-tech text-sm font-bold text-[#D97706]';
+          liveScoreBar.className = 'h-full bg-[#D97706]';
+          liveTierPill.textContent = 'BEIGE FLAG';
+          liveTierPill.className = 'font-mono-tech text-[10px] px-1.5 py-0.5 bg-[#121215] text-[#D97706] border border-[#27272A]';
+        } else if (s <= 80) {
+          liveScoreText.className = 'font-mono-tech text-sm font-bold text-[#DC2626]';
+          liveScoreBar.className = 'h-full bg-[#DC2626]';
+          liveTierPill.textContent = 'RED FLAG';
+          liveTierPill.className = 'font-mono-tech text-[10px] px-1.5 py-0.5 bg-[#121215] text-[#DC2626] border border-[#DC2626]';
+        } else {
+          liveScoreText.className = 'font-mono-tech text-sm font-bold text-[#DC2626]';
+          liveScoreBar.className = 'h-full bg-[#DC2626]';
+          liveTierPill.textContent = 'BIOHAZARD';
+          liveTierPill.className = 'font-mono-tech text-[10px] px-1.5 py-0.5 bg-[#DC2626] text-white border border-[#DC2626]';
+        }
+      }
+
+      function getTierClassification(data) {
+        const s = data.score;
+        const axes = [
+          { key: 'ghosting', name: 'Ghosting & Digital Latency', pct: data.axisPct.ghosting },
+          { key: 'manipulation', name: 'Gaslighting & Manipulation', pct: data.axisPct.manipulation },
+          { key: 'loyalty', name: 'Loyalty & Roster Anomaly', pct: data.axisPct.loyalty },
+          { key: 'delusion', name: 'Delusion & Zero Reciprocity', pct: data.axisPct.delusion }
+        ];
+        axes.sort((a, b) => b.pct - a.pct);
+        const primary = axes[0].pct > 0 ? axes[0] : { key: 'none', name: 'Minimal Threat Signals', pct: 0 };
+        const survivalOdds = Math.max(1.2, +(100 - s * 0.94).toFixed(1));
+
+        if (s <= 25) {
+          return {
+            tierBadge: 'TIER 01 // GREEN FLAG',
+            tierShort: 'GREEN FLAG',
+            title: 'Low Hazard Profile',
+            dropRate: 'Score Range: 0% to 25%',
+            accentHex: '#16A34A',
+            roast: 'Subject displays minimal toxicity indicators. Either genuinely consistent or operating in early-stage stealth mode. Maintain standard boundaries and re-audit in 30 days.',
+            countermeasure: 'Countermeasure: Standard observation protocol.',
+            shortQuote: '"Minimal toxicity detected. Recalibrate telemetry in 30 days."',
+            primaryVector: primary.name,
+            survivalOdds: `${survivalOdds}%`
+          };
+        } else if (s <= 55) {
+          return {
+            tierBadge: 'TIER 02 // BEIGE FLAG',
+            tierShort: 'BEIGE FLAG',
+            title: 'Inconsistent NPC Behavior',
+            dropRate: 'Score Range: 26% to 55%',
+            accentHex: '#D97706',
+            roast: 'Moderate behavioral friction detected. Weather-dependent mood swings, dry replies, and selective effort. Manageable only if you stop over-investing bandwidth.',
+            countermeasure: 'Countermeasure: Match effort 1:1 and eliminate double-texting.',
+            shortQuote: '"Moderate behavioral friction: dry replies and selective effort."',
+            primaryVector: primary.name,
+            survivalOdds: `${survivalOdds}%`
+          };
+        } else if (s <= 80) {
+          return {
+            tierBadge: 'TIER 03 // WALKING RED FLAG',
+            tierShort: 'WALKING RED FLAG',
+            title: 'Chernobyl Lite',
+            dropRate: 'Score Range: 56% to 80%',
+            accentHex: '#DC2626',
+            roast: 'High gaslighting and accountability deflection detected. Subject reverses blame during arguments, maintains backup rosters, and communicates via cryptic social stories.',
+            countermeasure: 'Countermeasure: Initiate tactical retreat. Abandon "I can fix them" protocol.',
+            shortQuote: '"Chernobyl Lite: High gaslighting and cryptic story broadcasting."',
+            primaryVector: primary.name,
+            survivalOdds: `${survivalOdds}%`
+          };
+        } else {
+          return {
+            tierBadge: 'TIER 04 // CRITICAL BIOHAZARD',
+            tierShort: 'CRITICAL BIOHAZARD',
+            title: 'Immediate Exit Required',
+            dropRate: 'Score Range: 81% to 100%',
+            accentHex: '#DC2626',
+            roast: 'Critical toxicity threshold breached. At this level, you do not need relationship advice; you need a digital forensics audit and strict no-contact containment.',
+            countermeasure: 'Countermeasure: Immediate block and archive across all channels.',
+            shortQuote: '"Critical threshold breached. Immediate no-contact containment required."',
+            primaryVector: primary.name,
+            survivalOdds: `${survivalOdds}%`
+          };
+        }
+      }
+
+      function executeAudit() {
+        const data = calculateTelemetry();
+        const tier = getTierClassification(data);
+        const rawHandle = targetAliasInput.value.trim() || 'SUBJECT_01';
+        const caseId = `#RF-${Math.floor(1000 + Math.random() * 9000)}`;
+        const todayStr = new Date().toISOString().split('T')[0];
+
+        latestAuditState = { data, tier, handle: rawHandle, caseId, date: todayStr };
+
+        resultsSection.classList.add('hidden');
+        scanTerminal.classList.remove('hidden');
+        scanLogs.innerHTML = '';
+        scanPercent.textContent = '0%';
+        scanProgressBar.style.width = '0%';
+        scanTerminal.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+        const steps = [
+          { pct: 25, text: `> [0.2s] Acquiring telemetry signature for ${rawHandle}...` },
+          { pct: 55, text: `> [0.5s] Parsing DM latency & social visibility anomalies...` },
+          { pct: 80, text: `> [0.8s] Computing gaslight index & backup roster weights...` },
+          { pct: 100, text: `> [1.0s] Audit complete. Rendering incident report.` }
+        ];
+
+        steps.forEach((step, idx) => {
+          setTimeout(() => {
+            const line = document.createElement('div');
+            line.textContent = step.text;
+            if (idx === steps.length - 1) line.className = 'text-[#F4F4F5] font-bold';
+            scanLogs.appendChild(line);
+            scanPercent.textContent = `${step.pct}%`;
+            scanProgressBar.style.width = `${step.pct}%`;
+          }, (idx + 1) * 220);
+        });
+
+        setTimeout(() => {
+          scanTerminal.classList.add('hidden');
+          renderDiagnosticReport(latestAuditState);
+          resultsSection.classList.remove('hidden');
+          resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 1000);
+      }
+
+      function renderDiagnosticReport(state) {
+        const { data, tier, handle, caseId, date } = state;
+
+        document.getElementById('res-case-id').textContent = caseId;
+        document.getElementById('res-target-name').textContent = handle;
+
+        const badgeEl = document.getElementById('res-tier-badge');
+        badgeEl.textContent = tier.tierBadge;
+        badgeEl.style.color = tier.accentHex;
+        badgeEl.style.borderColor = tier.accentHex;
+
+        const titleEl = document.getElementById('res-tier-title');
+        titleEl.textContent = tier.title;
+
+        document.getElementById('res-drop-rate').textContent = tier.dropRate;
+        const scoreBig = document.getElementById('res-score-big');
+        scoreBig.textContent = `${data.score}%`;
+        scoreBig.style.color = tier.accentHex;
+
+        document.getElementById('res-survival').textContent = tier.survivalOdds;
+        document.getElementById('res-primary-vector').textContent = tier.primaryVector;
+
+        const roastBox = document.getElementById('roast-box');
+        roastBox.style.borderLeftColor = tier.accentHex;
+
+        document.getElementById('res-roast-text').textContent = tier.roast;
+        document.getElementById('res-countermeasure').textContent = tier.countermeasure;
+
+        const setAxis = (idPrefix, val) => {
+          document.getElementById(`axis-${idPrefix}-val`).textContent = `${val}%`;
+          const bar = document.getElementById(`axis-${idPrefix}-bar`);
+          bar.style.width = `${val}%`;
+          bar.style.backgroundColor = tier.accentHex;
+        };
+
+        setAxis('ghosting', data.axisPct.ghosting);
+        setAxis('manipulation', data.axisPct.manipulation);
+        setAxis('loyalty', data.axisPct.loyalty);
+        setAxis('delusion', data.axisPct.delusion);
+
+        const flagsList = document.getElementById('res-flags-list');
+        flagsList.innerHTML = '';
+        if (data.activeFlags.length === 0) {
+          const li = document.createElement('li');
+          li.className = 'text-[#16A34A]';
+          li.textContent = '[OK] Zero behavioral anomalies flagged in current scan.';
+          flagsList.appendChild(li);
+        } else {
+          data.activeFlags.forEach((f) => {
+            const li = document.createElement('li');
+            li.className = 'flex items-start gap-2';
+            li.innerHTML = `<span class="text-[#DC2626] font-bold">[+${f.weight}]</span> <span>${escapeHtml(f.label)}</span>`;
+            flagsList.appendChild(li);
+          });
+        }
+
+        document.getElementById('rec-date').textContent = date;
+        document.getElementById('rec-id').textContent = caseId;
+        document.getElementById('rec-target').textContent = handle;
+        const recScore = document.getElementById('rec-score');
+        recScore.textContent = `${data.score}%`;
+        recScore.style.color = tier.accentHex;
+
+        const recTier = document.getElementById('rec-tier');
+        recTier.textContent = tier.tierShort;
+        recTier.style.color = tier.accentHex;
+        recTier.style.borderColor = tier.accentHex;
+
+        document.getElementById('rec-survival').textContent = tier.survivalOdds;
+        document.getElementById('rec-vector').textContent = tier.primaryVector.toUpperCase();
+        document.getElementById('rec-quote').textContent = tier.shortQuote;
+
+        const recTopFlags = document.getElementById('rec-top-flags');
+        recTopFlags.innerHTML = '';
+        const top3 = data.activeFlags.slice(0, 3);
+        if (top3.length === 0) {
+          recTopFlags.innerHTML = '<div class="text-[#16A34A]">- Clean telemetry record</div>';
+        } else {
+          top3.forEach((f) => {
+            const div = document.createElement('div');
+            div.className = 'truncate';
+            div.textContent = `[!] ${f.label}`;
+            recTopFlags.appendChild(div);
+          });
+        }
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function copyAuditSummary() {
+        if (!latestAuditState) return;
+        const { data, tier, handle, caseId } = latestAuditState;
+        const topFlagsText = data.activeFlags.length
+          ? data.activeFlags.slice(0, 3).map((f) => `- ${f.label}`).join('\n')
+          : '- Zero red flags detected';
+
+        const summary = [
+          `MERI WALI ALAG H // RED FLAG AUDIT (${caseId})`,
+          `Target: ${handle}`,
+          `Toxicity Score: ${data.score}% (${tier.tierShort})`,
+          `Verdict: ${tier.title}`,
+          `Survival Odds: ${tier.survivalOdds}`,
+          ``,
+          `Top Detected Anomalies:`,
+          topFlagsText,
+          ``,
+          `Diagnosis: ${tier.shortQuote}`
+        ].join('\n');
+
+        const textarea = document.createElement('textarea');
+        textarea.value = summary;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast('Audit summary copied to clipboard.');
+        } catch (err) {
+          showToast('Copy failed.', true);
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function downloadReceiptPng() {
+        if (!latestAuditState) return;
+        const { data, tier, handle, caseId, date } = latestAuditState;
+        const canvas = document.getElementById('receipt-canvas');
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width;
+        const H = canvas.height;
+
+        ctx.fillStyle = '#09090B';
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.03)';
+        ctx.lineWidth = 1;
+        for (let x = 0; x < W; x += 32) {
+          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+        }
+        for (let y = 0; y < H; y += 32) {
+          ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+        }
+
+        const pad = 60;
+        const cardX = pad;
+        const cardY = 70;
+        const cardW = W - pad * 2;
+        const cardH = H - 140;
+
+        ctx.fillStyle = '#121215';
+        ctx.fillRect(cardX, cardY, cardW, cardH);
+        ctx.strokeStyle = '#3F3F46';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(cardX, cardY, cardW, cardH);
+
+        ctx.fillStyle = tier.accentHex;
+        ctx.fillRect(cardX, cardY, cardW, 8);
+
+        ctx.fillStyle = '#A1A1AA';
+        ctx.font = '700 18px "JetBrains Mono", monospace';
+        ctx.fillText('MERI WALI ALAG H // BEHAVIORAL AUDIT', cardX + 48, cardY + 65);
+
+        ctx.fillStyle = '#F4F4F5';
+        ctx.font = '800 32px "JetBrains Mono", monospace';
+        ctx.fillText('RED FLAG INCIDENT RECEIPT', cardX + 48, cardY + 108);
+
+        ctx.fillStyle = '#71717A';
+        ctx.font = '500 18px "JetBrains Mono", monospace';
+        ctx.fillText(`${caseId}  //  ${date}`, cardX + 48, cardY + 145);
+
+        ctx.strokeStyle = '#27272A';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(cardX + 48, cardY + 175);
+        ctx.lineTo(cardX + cardW - 48, cardY + 175);
+        ctx.stroke();
+
+        const boxX = cardX + 48;
+        const boxY = cardY + 205;
+        const boxW = cardW - 96;
+        const boxH = 320;
+
+        ctx.fillStyle = '#09090B';
+        ctx.fillRect(boxX, boxY, boxW, boxH);
+        ctx.strokeStyle = '#27272A';
+        ctx.strokeRect(boxX, boxY, boxW, boxH);
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#71717A';
+        ctx.font = '700 18px "JetBrains Mono", monospace';
+        ctx.fillText('SUBJECT HANDLE', W / 2, boxY + 45);
+
+        ctx.fillStyle = '#F4F4F5';
+        ctx.font = '700 30px "JetBrains Mono", monospace';
+        ctx.fillText(handle, W / 2, boxY + 86);
+
+        ctx.fillStyle = tier.accentHex;
+        ctx.font = '800 112px "JetBrains Mono", monospace';
+        ctx.fillText(`${data.score}%`, W / 2, boxY + 205);
+
+        ctx.fillStyle = '#A1A1AA';
+        ctx.font = '700 20px "JetBrains Mono", monospace';
+        ctx.fillText('OVERALL TOXICITY SCORE', W / 2, boxY + 242);
+
+        ctx.fillStyle = tier.accentHex;
+        ctx.font = '800 22px "JetBrains Mono", monospace';
+        ctx.fillText(`[ ${tier.tierShort} / ${tier.title.toUpperCase()} ]`, W / 2, boxY + 290);
+
+        ctx.textAlign = 'left';
+
+        let curY = boxY + boxH + 55;
+        ctx.font = '600 20px "JetBrains Mono", monospace';
+        ctx.fillStyle = '#A1A1AA';
+        ctx.fillText('SURVIVAL ODDS:', cardX + 48, curY);
+        ctx.fillStyle = '#16A34A';
+        ctx.fillText(tier.survivalOdds, cardX + 310, curY);
+
+        curY += 40;
+        ctx.fillStyle = '#A1A1AA';
+        ctx.fillText('PRIMARY VECTOR:', cardX + 48, curY);
+        ctx.fillStyle = '#F4F4F5';
+        ctx.fillText(tier.primaryVector.slice(0, 26), cardX + 310, curY);
+
+        curY += 45;
+        ctx.fillStyle = '#A1A1AA';
+        ctx.font = '700 18px "JetBrains Mono", monospace';
+        ctx.fillText('DETECTED SIGNATURES:', cardX + 48, curY);
+
+        curY += 38;
+        ctx.font = '500 18px "JetBrains Mono", monospace';
+        const topFlags = data.activeFlags.slice(0, 4);
+        if (topFlags.length === 0) {
+          ctx.fillStyle = '#16A34A';
+          ctx.fillText('[OK] Zero anomalies flagged in audit.', cardX + 48, curY);
+        } else {
+          topFlags.forEach((f) => {
+            ctx.fillStyle = '#DC2626';
+            ctx.fillText('[!]', cardX + 48, curY);
+            ctx.fillStyle = '#F4F4F5';
+            const truncated = f.label.length > 44 ? f.label.slice(0, 42) + '...' : f.label;
+            ctx.fillText(truncated, cardX + 95, curY);
+            curY += 36;
+          });
+        }
+
+        const quoteY = cardY + cardH - 210;
+        ctx.fillStyle = '#09090B';
+        ctx.fillRect(cardX + 48, quoteY, cardW - 96, 105);
+        ctx.strokeStyle = '#27272A';
+        ctx.strokeRect(cardX + 48, quoteY, cardW - 96, 105);
+        ctx.fillStyle = '#A1A1AA';
+        ctx.font = '18px "JetBrains Mono", monospace';
+        wrapCanvasText(ctx, tier.shortQuote, cardX + 70, quoteY + 40, cardW - 140, 28);
+
+        ctx.fillStyle = '#71717A';
+        ctx.font = '700 18px "JetBrains Mono", monospace';
+        ctx.fillText('MERI WALI ALAG H // SUITE', cardX + 48, cardY + cardH - 35);
+        ctx.fillStyle = tier.accentHex;
+        ctx.fillText('VERIFIED', cardX + cardW - 145, cardY + cardH - 35);
+
+        const link = document.createElement('a');
+        const safeName = handle.replace(/[^a-zA-Z0-9_-]/g, '');
+        link.download = `redflag-audit-${safeName || 'subject'}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+        showToast('PNG receipt downloaded.');
+      }
+
+      function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+        const words = text.split(' ');
+        let line = '';
+        for (let n = 0; n < words.length; n++) {
+          const testLine = line + words[n] + ' ';
+          if (ctx.measureText(testLine).width > maxWidth && n > 0) {
+            ctx.fillText(line, x, y);
+            line = words[n] + ' ';
+            y += lineHeight;
+          } else {
+            line = testLine;
+          }
+        }
+        ctx.fillText(line, x, y);
+      }
+
+      function loadDemoPreset() {
+        targetAliasInput.value = 'Subject_Demo_01';
+        relDurationSelect.value = 'situationship';
+        latencySlider.value = '3';
+        rosterSlider.value = '6';
+        const demoIndices = [0, 1, 3, 4, 5, 6, 9, 11, 14, 15];
+        flagCheckboxes.forEach((cb, idx) => { cb.checked = demoIndices.includes(idx); });
+        updateLivePreview();
+        executeAudit();
+      }
+
+      function resetAudit() {
+        targetAliasInput.value = '';
+        relDurationSelect.value = 'under6m';
+        latencySlider.value = '0';
+        rosterSlider.value = '0';
+        flagCheckboxes.forEach((cb) => { cb.checked = false; });
+        resultsSection.classList.add('hidden');
+        scanTerminal.classList.add('hidden');
+        latestAuditState = null;
+        updateLivePreview();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        showToast('Telemetry reset.');
+      }
+
+      latencySlider.addEventListener('input', updateLivePreview);
+      rosterSlider.addEventListener('input', updateLivePreview);
+      relDurationSelect.addEventListener('change', updateLivePreview);
+      flagCheckboxes.forEach((cb) => cb.addEventListener('change', updateLivePreview));
+
+      btnExecuteAudit.addEventListener('click', executeAudit);
+      btnPresetToxic.addEventListener('click', loadDemoPreset);
+      btnResetTop.addEventListener('click', resetAudit);
+      btnResetBottom.addEventListener('click', resetAudit);
+      btnCopySummary.addEventListener('click', copyAuditSummary);
+      btnDownloadPng.addEventListener('click', downloadReceiptPng);
+
+      updateLivePreview();
+    })();
+  </script>
+</body>
+</html>

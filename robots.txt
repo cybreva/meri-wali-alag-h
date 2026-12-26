@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meriwalialagh.vercel.app/sitemap.xml

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anti-Dowry Legal Risk & Satirical Rate Calculator | Meri Wali Alag H</title>
+  <meta name="description" content="Satirical calculator demonstrating hypothetical marriage demands alongside statutory prison penalties under IPC Section 498A and the Dowry Prohibition Act, 1961." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://meriwalialagh.vercel.app/dowry.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meri Wali Alag H" />
+  <meta property="og:title" content="Anti-Dowry Legal Risk & Satirical Rate Calculator | Meri Wali Alag H" />
+  <meta property="og:description" content="Satirical calculator demonstrating hypothetical marriage demands alongside statutory prison penalties under IPC Section 498A and the Dowry Prohibition Act, 1961." />
+  <meta property="og:url" content="https://meriwalialagh.vercel.app/dowry.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Anti-Dowry Legal Risk & Satirical Rate Calculator | Meri Wali Alag H" />
+  <meta name="twitter:description" content="Satirical calculator demonstrating hypothetical marriage demands alongside statutory prison penalties under IPC Section 498A and the Dowry Prohibition Act, 1961." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Satirical Dowry Legal Risk Calculator - Meri Wali Alag H",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "All",
+    "url": "https://meriwalialagh.vercel.app/dowry.html",
+    "description": "Satirical awareness tool calculating hypothetical dowry valuations and statutory prison sentences under Indian law."
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="suite.css" />
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-[#DC2626] selection:text-white">
+
+  <!-- Mobile Right-Side Drawer Toggle -->
+  <div class="lg:hidden fixed top-0 right-0 z-50 p-3">
+    <button type="button" id="mobile-nav-toggle" aria-label="Toggle Navigation"
+      class="bg-[#121215] border border-[#3F3F46] text-[#F4F4F5] font-mono-tech text-xs font-bold px-3 py-2 uppercase tracking-wider">
+      MENU [+]
+    </button>
+  </div>
+
+  <!-- Right-Side Fixed Navigation Rail -->
+  <aside id="right-nav-rail" class="right-nav-rail" aria-label="Primary Suite Navigation">
+    <div>
+      <div class="p-4 border-b border-[#27272A] bg-[#09090B]">
+        <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[#DC2626] font-bold">
+          SATIRE RISK SUITE
+        </div>
+        <a href="index.html" class="block font-mono-tech text-base font-extrabold tracking-tight text-[#F4F4F5] mt-1 no-underline">
+          MERI WALI ALAG H
+        </a>
+        <div class="font-mono-tech text-[10px] text-[#71717A] mt-1">
+          CLIENT-SIDE ENGINE // 0 API
+        </div>
+      </div>
+      <nav class="flex flex-col">
+        
+        <a href="index.html" class="nav-link-item">
+          <span>00 // SUITE HUB</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">HOME</span>
+        </a>
+        <a href="red-flag.html" class="nav-link-item">
+          <span>01 // RED FLAG AUDIT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">TOXICITY</span>
+        </a>
+        <a href="body-count.html" class="nav-link-item">
+          <span>02 // BODY COUNT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">LEDGER</span>
+        </a>
+        <a href="dowry.html" class="nav-link-item active">
+          <span>03 // DOWRY RATE</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">IPC 498A</span>
+        </a>
+        <a href="alimony.html" class="nav-link-item">
+          <span>04 // ALIMONY CALC</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DAMAGE</span>
+        </a>
+        <a href="methodology.html" class="nav-link-item">
+          <span>05 // METHODOLOGY</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DOCS</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-[#27272A] bg-[#09090B] space-y-2">
+      <div class="font-mono-tech text-[10px] text-[#A1A1AA] uppercase">
+        PRIVACY GUARANTEE
+      </div>
+      <p class="font-mono-tech text-[11px] text-[#71717A] leading-relaxed">
+        All calculations execute locally in browser memory. Zero cookies, zero tracking, zero server uploads.
+      </p>
+    </div>
+  </aside>
+
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-nav-toggle');
+      const rail = document.getElementById('right-nav-rail');
+      if (toggleBtn && rail) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = rail.classList.toggle('open');
+          toggleBtn.textContent = isOpen ? 'CLOSE [X]' : 'MENU [+]';
+        });
+      }
+    })();
+  </script>
+
+
+  <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Legal Disclaimer Banner (Inline Non-Blocking + Dismissible Notice) -->
+  <main class="max-w-5xl w-full mx-auto px-4 sm:px-8 py-8 space-y-6">
+
+    <!-- Statutory Legal Warning Header -->
+    <section class="border-2 border-[#DC2626] bg-[#121215] p-5 space-y-2">
+      <div class="flex items-center justify-between font-mono-tech text-xs font-bold text-[#DC2626] uppercase">
+        <span>STATUTORY WARNING // DOWRY PROHIBITION ACT, 1961 &amp; IPC SEC 498A</span>
+        <span>SATIRE &amp; AWARENESS</span>
+      </div>
+      <p class="text-xs sm:text-sm text-[#F4F4F5] leading-relaxed">
+        Demanding, giving, or abetting dowry in any form is a cognizable, non-bailable criminal offense punishable by a minimum of 5 years imprisonment and fines. This tool exists strictly to satirize regressive marriage negotiations and highlight statutory consequences.
+      </p>
+    </section>
+
+    <!-- Title Header -->
+    <section class="border border-[#27272A] bg-[#121215] p-5 sm:p-6 space-y-2">
+      <div class="font-mono-tech text-xs uppercase tracking-widest text-[#A1A1AA]">
+        MOD_03 // RISHTA MARKET &amp; STATUTORY RISK SIMULATOR
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F4F4F5]">
+        Satirical Dowry &amp; Prison Risk Calculator
+      </h1>
+      <p class="text-sm text-[#A1A1AA] max-w-2xl">
+        Models hypothetical demands made under the euphemism of "wedding gifts" alongside the corresponding statutory prison risk and bride-side pushback.
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left Form -->
+      <div class="lg:col-span-7 bg-[#121215] border border-[#27272A] p-6 space-y-5">
+        <div class="flex items-center justify-between border-b border-[#27272A] pb-3">
+          <h2 class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#F4F4F5]">
+            GROOM PROFILE &amp; DEMAND PARAMETERS
+          </h2>
+          <span class="font-mono-tech text-xs text-[#71717A]">INR VALUATION</span>
+        </div>
+
+        <form id="dowry-form" onsubmit="event.preventDefault();" class="space-y-5">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="profession" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Groom Profession
+              </label>
+              <select id="profession" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()">
+                <option value="gov_ias">IAS / IPS / Grade-A Officer</option>
+                <option value="gov_bank">Government Bank PO / Clerk</option>
+                <option value="it_faang">FAANG / Senior Software Engineer</option>
+                <option value="startup">Startup Founder (High Equity, Low Cash)</option>
+                <option value="doctor">MD Doctor / Surgeon</option>
+                <option value="unemployed" selected>Unemployed / Dependent</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="monthlySalary" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Monthly In-Hand Salary (INR)
+              </label>
+              <input type="number" id="monthlySalary" value="45000" min="0" step="5000"
+                class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="education" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Academic Pedigree
+              </label>
+              <select id="education" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()">
+                <option value="iit">IIT / IIM / AIIMS</option>
+                <option value="tier1">NIT / BITS / Tier-1 University</option>
+                <option value="local" selected>Private Engineering / Commerce College</option>
+                <option value="degree_pass">General Undergraduate Degree</option>
+                <option value="school">High School</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="car" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Demanded "Gift" Vehicle
+              </label>
+              <select id="car" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()">
+                <option value="fortuner">Toyota Fortuner 4x4</option>
+                <option value="creta" selected>Hyundai Creta / Mahindra Thar</option>
+                <option value="wagonr">Maruti Swift / WagonR</option>
+                <option value="pulsar">Royal Enfield / Commuter Bike</option>
+                <option value="cycle">Standard Bicycle</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="property" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Ancestral Property Status
+              </label>
+              <select id="property" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()">
+                <option value="huge">Agricultural Land / Metro Flat</option>
+                <option value="medium" selected>Single Family House</option>
+                <option value="rented">Rented Accommodation</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="brideBg" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Bride Profile &amp; Legal Awareness
+              </label>
+              <select id="brideBg" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateDowry()">
+                <option value="working">Independent Professional (Zero Tolerance)</option>
+                <option value="rich">Business Family Background</option>
+                <option value="humble" selected>Middle-Class Family</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="bg-[#09090B] border border-[#27272A] p-4 space-y-2">
+            <div class="flex justify-between font-mono-tech text-xs uppercase">
+              <span class="text-[#A1A1AA]">Relatives / Tauji Greed Multiplier:</span>
+              <span id="greedVal" class="text-[#DC2626] font-bold">Medium (30%)</span>
+            </div>
+            <input type="range" id="greedLevel" min="1" max="3" value="2" class="sharp-slider"
+              oninput="updateGreedText(this.value); calculateDowry();" />
+            <div class="flex justify-between font-mono-tech text-[10px] text-[#71717A]">
+              <span>1: Subtle Hints</span>
+              <span>2: Relatives Pressure</span>
+              <span>3: Explicit Demand</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="calculateDowry(true)"
+            class="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-mono-tech font-extrabold py-3.5 px-6 border border-[#DC2626] uppercase text-xs tracking-wider cursor-pointer">
+            CALCULATE HYPOTHETICAL DEMAND &amp; JAIL RISK
+          </button>
+        </form>
+      </div>
+
+      <!-- Right Output -->
+      <div class="lg:col-span-5 space-y-5">
+
+        <div class="bg-[#121215] border-2 border-[#DC2626] p-6 space-y-3">
+          <div class="font-mono-tech text-xs uppercase font-bold tracking-wider text-[#DC2626]">
+            HYPOTHETICAL ILLEGAL DEMAND VALUATION
+          </div>
+          <div id="totalDowry" class="font-mono-tech text-3xl sm:text-4xl font-extrabold text-[#F4F4F5]">
+            INR 0
+          </div>
+          <div class="font-mono-tech text-xs text-[#A1A1AA]" id="goldEquivalent">
+            Gold Equivalent: 0 Tola
+          </div>
+
+          <div class="pt-4 border-t border-[#27272A] space-y-1.5">
+            <div class="flex justify-between items-center font-mono-tech text-xs font-bold">
+              <span class="text-[#A1A1AA]">PROSECUTION &amp; JAIL RISK:</span>
+              <span id="jailRiskText" class="text-[#DC2626]">95%</span>
+            </div>
+            <div class="w-full bg-[#09090B] h-3 border border-[#27272A]">
+              <div id="jailRiskBar" class="bg-[#DC2626] h-full" style="width: 95%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breakdown Table -->
+        <div class="bg-[#121215] border border-[#27272A] p-5 space-y-3">
+          <h3 class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#F4F4F5] border-b border-[#27272A] pb-2">
+            ITEMIZED SURCHARGE BREAKDOWN
+          </h3>
+          <div class="space-y-2 font-mono-tech text-xs">
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Profession &amp; Degree Tag</span>
+              <span id="professionVal" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Vehicle "Gift" Valuation</span>
+              <span id="carVal" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Gold &amp; Jewelry Surcharge</span>
+              <span id="goldVal" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Catering &amp; Venue Hosting</span>
+              <span id="weddingVal" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1">
+              <span class="text-[#A1A1AA]">Relatives Ego Surcharge</span>
+              <span id="greedValAmount" class="font-bold text-[#DC2626]">INR 0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legal & Social Reality Box -->
+        <div class="bg-[#121215] border-l-4 border-l-[#DC2626] border border-[#27272A] p-5 space-y-3">
+          <div class="font-mono-tech text-xs font-bold text-[#F4F4F5] uppercase">
+            BRIDE FAMILY RESPONSE
+          </div>
+          <p id="papaReaction" class="text-sm text-[#A1A1AA] leading-relaxed">
+            "Loading..."
+          </p>
+          <div class="bg-[#09090B] p-3 border border-[#27272A]">
+            <div class="font-mono-tech text-[10px] uppercase font-bold text-[#DC2626] mb-1">STATUTORY PENALTY:</div>
+            <div id="legalWarning" class="font-mono-tech text-xs text-[#F4F4F5]">-</div>
+          </div>
+        </div>
+
+        <button type="button" onclick="copySatireSummary()"
+          class="w-full bg-[#121215] hover:bg-[#18181C] text-[#F4F4F5] font-mono-tech text-xs font-bold py-3 px-4 border border-[#3F3F46] uppercase cursor-pointer">
+          COPY AWARENESS REPORT
+        </button>
+      </div>
+    </div>
+
+    <footer class="border-t border-[#27272A] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-tech text-xs text-[#71717A]">
+      <div>MERI WALI ALAG H // MOD_03 ANTI-DOWRY AWARENESS SATIRE</div>
+      <a href="methodology.html" class="hover:text-[#F4F4F5] underline underline-offset-4">Legal Disclaimer</a>
+    </footer>
+  </main>
+
+  <script>
+    const greedLabels = {
+      "1": "Low (10% Subtle Hints)",
+      "2": "Medium (30% Relatives Pressure)",
+      "3": "High (60% Explicit Demand)"
+    };
+
+    const papaReactions = [
+      "Bhai sahab, beti ki shaadi kar rahe hain ya bank auction? Thodi sharam rakhiye.",
+      "Itna dowry maang rahe ho, ladka shaadi kar raha hai ya startup funding utha raha hai?",
+      "Fortuner aur gold dono chahiye? Pehle khud ki kamai se EMI bharne ki aukaat banaiye.",
+      "Accha hua pehle hi asliyat saamne aa gayi. Police complaint abhi darj karwayein ya kal subah?",
+      "Sarkari naukri kya mil gayi, Tauji ne toh poora rate card print karwa diya."
+    ];
+
+    function updateGreedText(val) {
+      document.getElementById('greedVal').innerText = greedLabels[val];
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = "bg-[#121215] border border-[#F4F4F5] text-[#F4F4F5] font-mono-tech text-xs px-4 py-2.5";
+      toast.textContent = msg;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 2500);
+    }
+
+    function calculateDowry(isExplicitClick = false) {
+      const profession = document.getElementById('profession').value;
+      const education = document.getElementById('education').value;
+      const car = document.getElementById('car').value;
+      const brideBg = document.getElementById('brideBg').value;
+      const greedLevel = parseInt(document.getElementById('greedLevel').value, 10) || 1;
+
+      let professionBase = 100000;
+      if (profession === 'gov_ias') professionBase = 5000000;
+      else if (profession === 'gov_bank') professionBase = 1500000;
+      else if (profession === 'it_faang') professionBase = 2500000;
+      else if (profession === 'doctor') professionBase = 3500000;
+      else if (profession === 'startup') professionBase = 800000;
+
+      let eduBonus = 0;
+      if (education === 'iit') eduBonus = 1500000;
+      else if (education === 'tier1') eduBonus = 800000;
+      else if (education === 'local') eduBonus = 200000;
+
+      let carVal = 10000;
+      if (car === 'fortuner') carVal = 4000000;
+      else if (car === 'creta') carVal = 1800000;
+      else if (car === 'wagonr') carVal = 700000;
+      else if (car === 'pulsar') carVal = 180000;
+
+      const goldVal = Math.round((professionBase + carVal) * 0.25);
+      const weddingVal = Math.round((professionBase + carVal) * 0.20);
+      const greedMultiplier = greedLevel === 1 ? 0.10 : (greedLevel === 2 ? 0.30 : 0.60);
+      const greedValAmount = Math.round((professionBase + carVal) * greedMultiplier);
+
+      const totalValuation = professionBase + eduBonus + carVal + goldVal + weddingVal + greedValAmount;
+
+      let jailRisk = 45 + (greedLevel * 15);
+      if (car === 'fortuner') jailRisk += 15;
+      if (brideBg === 'working') jailRisk += 20;
+      jailRisk = Math.min(99, jailRisk);
+
+      const goldTolas = Math.round(totalValuation / 70000);
+
+      document.getElementById('totalDowry').innerText = 'INR ' + totalValuation.toLocaleString('en-IN');
+      document.getElementById('goldEquivalent').innerText = `Gold Equivalent: ~${goldTolas} Tola (Plus Wedding Expenses)`;
+      document.getElementById('professionVal').innerText = 'INR ' + (professionBase + eduBonus).toLocaleString('en-IN');
+      document.getElementById('carVal').innerText = 'INR ' + carVal.toLocaleString('en-IN');
+      document.getElementById('goldVal').innerText = 'INR ' + goldVal.toLocaleString('en-IN');
+      document.getElementById('weddingVal').innerText = 'INR ' + weddingVal.toLocaleString('en-IN');
+      document.getElementById('greedValAmount').innerText = 'INR ' + greedValAmount.toLocaleString('en-IN');
+
+      document.getElementById('jailRiskBar').style.width = jailRisk + '%';
+      document.getElementById('jailRiskText').innerText = `${jailRisk}% (Non-Bailable Offense)`;
+
+      const reaction = papaReactions[Math.floor(Math.random() * papaReactions.length)];
+      document.getElementById('papaReaction').innerText = `"${reaction}"`;
+      document.getElementById('legalWarning').innerText = `Demanding INR ${totalValuation.toLocaleString('en-IN')} carries a minimum 5-year prison sentence under the Dowry Prohibition Act, 1961.`;
+
+      if (isExplicitClick) {
+        showToast("Valuation updated. Reminder: Dowry is a criminal offense.");
+      }
+    }
+
+    function copySatireSummary() {
+      const total = document.getElementById('totalDowry').innerText;
+      const reaction = document.getElementById('papaReaction').innerText;
+      const textToCopy = `MERI WALI ALAG H // ANTI-DOWRY SATIRE REPORT\nHypothetical Demand: ${total}\nResponse: ${reaction}\nSTATUTORY REMINDER: Dowry is illegal under IPC Sec 498A and the Dowry Prohibition Act, 1961.`;
+      const el = document.createElement('textarea');
+      el.value = textToCopy;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+      showToast("Awareness summary copied to clipboard.");
+    }
+
+    window.onload = function() { calculateDowry(); };
+  </script>
+</body>
+</html>

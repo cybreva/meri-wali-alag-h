@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meri Wali Alag H | Satirical Relationship Risk & Forensic Audit Suite</title>
+  <meta name="description" content="Four deterministic relationship risk calculators in one satirical suite: Red Flag Analyzer, Body Count Auditor, Anti-Dowry Legal Calculator, and Alimony Estimator." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://meriwalialagh.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meri Wali Alag H" />
+  <meta property="og:title" content="Meri Wali Alag H | Satirical Relationship Risk & Forensic Audit Suite" />
+  <meta property="og:description" content="Four deterministic relationship risk calculators in one satirical suite: Red Flag Analyzer, Body Count Auditor, Anti-Dowry Legal Calculator, and Alimony Estimator." />
+  <meta property="og:url" content="https://meriwalialagh.vercel.app/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Meri Wali Alag H | Satirical Relationship Risk & Forensic Audit Suite" />
+  <meta name="twitter:description" content="Four deterministic relationship risk calculators in one satirical suite: Red Flag Analyzer, Body Count Auditor, Anti-Dowry Legal Calculator, and Alimony Estimator." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Meri Wali Alag H Suite",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "All",
+    "url": "https://meriwalialagh.vercel.app/",
+    "description": "Interactive satirical relationship audit suite featuring Red Flag Analyzer, Body Count Auditor, Dowry Legal Risk Calculator, and Alimony Settlement Estimator."
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="suite.css" />
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-[#DC2626] selection:text-white">
+
+  <!-- Mobile Right-Side Drawer Toggle -->
+  <div class="lg:hidden fixed top-0 right-0 z-50 p-3">
+    <button type="button" id="mobile-nav-toggle" aria-label="Toggle Navigation"
+      class="bg-[#121215] border border-[#3F3F46] text-[#F4F4F5] font-mono-tech text-xs font-bold px-3 py-2 uppercase tracking-wider">
+      MENU [+]
+    </button>
+  </div>
+
+  <!-- Right-Side Fixed Navigation Rail -->
+  <aside id="right-nav-rail" class="right-nav-rail" aria-label="Primary Suite Navigation">
+    <div>
+      <div class="p-4 border-b border-[#27272A] bg-[#09090B]">
+        <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[#DC2626] font-bold">
+          SATIRE RISK SUITE
+        </div>
+        <a href="index.html" class="block font-mono-tech text-base font-extrabold tracking-tight text-[#F4F4F5] mt-1 no-underline">
+          MERI WALI ALAG H
+        </a>
+        <div class="font-mono-tech text-[10px] text-[#71717A] mt-1">
+          CLIENT-SIDE ENGINE // 0 API
+        </div>
+      </div>
+      <nav class="flex flex-col">
+        
+        <a href="index.html" class="nav-link-item active">
+          <span>00 // SUITE HUB</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">HOME</span>
+        </a>
+        <a href="red-flag.html" class="nav-link-item">
+          <span>01 // RED FLAG AUDIT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">TOXICITY</span>
+        </a>
+        <a href="body-count.html" class="nav-link-item">
+          <span>02 // BODY COUNT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">LEDGER</span>
+        </a>
+        <a href="dowry.html" class="nav-link-item">
+          <span>03 // DOWRY RATE</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">IPC 498A</span>
+        </a>
+        <a href="alimony.html" class="nav-link-item">
+          <span>04 // ALIMONY CALC</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DAMAGE</span>
+        </a>
+        <a href="methodology.html" class="nav-link-item">
+          <span>05 // METHODOLOGY</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DOCS</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-[#27272A] bg-[#09090B] space-y-2">
+      <div class="font-mono-tech text-[10px] text-[#A1A1AA] uppercase">
+        PRIVACY GUARANTEE
+      </div>
+      <p class="font-mono-tech text-[11px] text-[#71717A] leading-relaxed">
+        All calculations execute locally in browser memory. Zero cookies, zero tracking, zero server uploads.
+      </p>
+    </div>
+  </aside>
+
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-nav-toggle');
+      const rail = document.getElementById('right-nav-rail');
+      if (toggleBtn && rail) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = rail.classList.toggle('open');
+          toggleBtn.textContent = isOpen ? 'CLOSE [X]' : 'MENU [+]';
+        });
+      }
+    })();
+  </script>
+
+
+  <main class="max-w-5xl w-full mx-auto px-4 sm:px-8 py-8 sm:py-12 space-y-10">
+
+    <!-- Top Breadcrumb / System Header -->
+    <div class="border border-[#27272A] bg-[#121215] px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono-tech text-xs">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 bg-[#DC2626]"></span>
+        <span class="text-[#F4F4F5] font-bold">SUITE DIRECTORY // MERI WALI ALAG H</span>
+      </div>
+      <div class="text-[#A1A1AA]">
+        4 MODULES ACTIVE // STATIC CLIENT RUNTIME
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="border border-[#27272A] bg-[#121215] p-6 sm:p-10 space-y-6">
+      <div class="space-y-3">
+        <div class="font-mono-tech text-xs uppercase tracking-widest text-[#DC2626] font-bold">
+          [PRE-COMMITMENT DUE DILIGENCE]
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#F4F4F5] leading-tight">
+          Everyone believes their partner is an exception. Audit the evidence first.
+        </h1>
+        <p class="text-sm sm:text-base text-[#A1A1AA] max-w-3xl leading-relaxed">
+          Meri Wali Alag H is a four-part satirical risk assessment suite. Run structured behavioral checks, audit dating alibis, calculate statutory IPC 498A dowry penalties, or estimate post-divorce financial exposure before signing up for lifelong character development.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="red-flag.html" class="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-mono-tech text-xs font-bold uppercase tracking-wider px-5 py-3 border border-[#DC2626] transition">
+          START RED FLAG AUDIT
+        </a>
+        <a href="body-count.html" class="bg-[#09090B] hover:bg-[#18181C] text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase tracking-wider px-5 py-3 border border-[#3F3F46] transition">
+          OPEN BODY COUNT LEDGER
+        </a>
+        <a href="methodology.html" class="bg-transparent hover:bg-[#18181C] text-[#A1A1AA] hover:text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase tracking-wider px-5 py-3 border border-[#27272A] transition">
+          READ SCORING WEIGHTS
+        </a>
+      </div>
+    </section>
+
+    <!-- Interactive Live Diagnostic Triage Console -->
+    <section class="border border-[#27272A] bg-[#121215] p-6 sm:p-8 space-y-6" aria-labelledby="triage-heading">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#27272A] pb-4">
+        <div>
+          <span class="font-mono-tech text-[11px] uppercase tracking-wider text-[#DC2626] font-bold">INTERACTIVE DIAGNOSTIC CONSOLE</span>
+          <h2 id="triage-heading" class="text-xl sm:text-2xl font-extrabold text-[#F4F4F5] mt-0.5">
+            Instant Situation Triage
+          </h2>
+        </div>
+        <span class="font-mono-tech text-xs text-[#A1A1AA] border border-[#27272A] bg-[#09090B] px-3 py-1">
+          SELECT CURRENT STAGE BELOW
+        </span>
+      </div>
+
+      <p class="text-xs sm:text-sm text-[#A1A1AA]">
+        Select the symptoms or relationship stage below to route directly to the relevant diagnostic module with pre-configured context.
+      </p>
+
+      <!-- Interactive Stage Buttons -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="triage-selector">
+        <button type="button" data-stage="talking" class="triage-btn text-left p-4 bg-[#09090B] border border-[#DC2626] text-[#F4F4F5] transition cursor-pointer">
+          <div class="font-mono-tech text-[10px] text-[#DC2626] font-bold uppercase">STAGE 01</div>
+          <div class="font-bold text-sm mt-1">Talking Stage / Ghosting</div>
+          <div class="font-mono-tech text-[11px] text-[#A1A1AA] mt-1">Late replies, hidden stories</div>
+        </button>
+
+        <button type="button" data-stage="history" class="triage-btn text-left p-4 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] text-[#F4F4F5] transition cursor-pointer">
+          <div class="font-mono-tech text-[10px] text-[#A1A1AA] font-bold uppercase">STAGE 02</div>
+          <div class="font-bold text-sm mt-1">Suspicious Past Alibis</div>
+          <div class="font-mono-tech text-[11px] text-[#A1A1AA] mt-1">"Situationships do not count"</div>
+        </button>
+
+        <button type="button" data-stage="rishta" class="triage-btn text-left p-4 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] text-[#F4F4F5] transition cursor-pointer">
+          <div class="font-mono-tech text-[10px] text-[#A1A1AA] font-bold uppercase">STAGE 03</div>
+          <div class="font-bold text-sm mt-1">Rishta &amp; Vehicle Demands</div>
+          <div class="font-mono-tech text-[11px] text-[#A1A1AA] mt-1">Relatives asking for "gifts"</div>
+        </button>
+
+        <button type="button" data-stage="divorce" class="triage-btn text-left p-4 bg-[#09090B] border border-[#27272A] hover:border-[#3F3F46] text-[#F4F4F5] transition cursor-pointer">
+          <div class="font-mono-tech text-[10px] text-[#A1A1AA] font-bold uppercase">STAGE 04</div>
+          <div class="font-bold text-sm mt-1">Post-Marriage Exit Math</div>
+          <div class="font-mono-tech text-[11px] text-[#A1A1AA] mt-1">Asset split &amp; monthly liability</div>
+        </button>
+      </div>
+
+      <!-- Dynamic Triage Output Panel -->
+      <div id="triage-output" class="bg-[#09090B] border border-[#27272A] p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="space-y-1.5 max-w-2xl">
+          <div class="font-mono-tech text-xs text-[#DC2626] font-bold uppercase" id="triage-rec-code">
+            RECOMMENDED PROTOCOL: MOD_01 // RED FLAG ANALYZER
+          </div>
+          <p class="text-sm text-[#F4F4F5] font-medium" id="triage-rec-text">
+            High reply latency combined with selective story visibility indicates active roster management. Run a 19-point behavioral telemetry scan before investing further bandwidth.
+          </p>
+          <div class="font-mono-tech text-xs text-[#A1A1AA]" id="triage-rec-formula">
+            Primary Weighting: Ghosting Latency (max 41 pts) + Gaslight Index (max 35 pts)
+          </div>
+        </div>
+        <a id="triage-rec-link" href="red-flag.html" class="shrink-0 bg-[#F4F4F5] hover:bg-white text-[#09090B] font-mono-tech text-xs font-extrabold uppercase tracking-wider px-5 py-3 border border-[#F4F4F5] transition">
+          LAUNCH MODULE
+        </a>
+      </div>
+    </section>
+
+    <!-- Complete Suite Directory Grid -->
+    <section class="space-y-4" aria-labelledby="modules-heading">
+      <div class="flex items-center justify-between border-b border-[#27272A] pb-3">
+        <h2 id="modules-heading" class="font-mono-tech text-sm font-bold uppercase tracking-wider text-[#F4F4F5]">
+          SUITE MODULES (01 - 04)
+        </h2>
+        <span class="font-mono-tech text-xs text-[#71717A]">UNIFIED ENGINE v4.2</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Module 1 -->
+        <article class="border border-[#27272A] hover:border-[#3F3F46] bg-[#121215] p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between font-mono-tech text-xs">
+              <span class="text-[#DC2626] font-bold">MODULE 01</span>
+              <span class="text-[#71717A] border border-[#27272A] px-2 py-0.5">19 SIGNALS</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#F4F4F5]">
+              Red Flag &amp; Toxicity Audit Engine
+            </h3>
+            <p class="text-sm text-[#A1A1AA] leading-relaxed">
+              Evaluates ghosting latency, gaslighting frequency, backup friend rosters, and effort asymmetry across four weighted behavioral vectors. Generates a downloadable PNG incident receipt.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#27272A] flex items-center justify-between">
+            <span class="font-mono-tech text-[11px] text-[#71717A]">OUTPUT: 0-100% HAZARD SCORE</span>
+            <a href="red-flag.html" class="bg-[#09090B] hover:bg-[#DC2626] text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase px-4 py-2 border border-[#3F3F46] hover:border-[#DC2626] transition">
+              OPEN TOOL
+            </a>
+          </div>
+        </article>
+
+        <!-- Module 2 -->
+        <article class="border border-[#27272A] hover:border-[#3F3F46] bg-[#121215] p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between font-mono-tech text-xs">
+              <span class="text-[#DC2626] font-bold">MODULE 02</span>
+              <span class="text-[#71717A] border border-[#27272A] px-2 py-0.5">ALIBI MATRIX</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#F4F4F5]">
+              Forensic Body Count Auditor
+            </h3>
+            <p class="text-sm text-[#A1A1AA] leading-relaxed">
+              Adjusts self-reported relationship counts using deterministic loophole multipliers for unlabelled situationships, vacation amnesia, and archived ex-partner contact.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#27272A] flex items-center justify-between">
+            <span class="font-mono-tech text-[11px] text-[#71717A]">OUTPUT: ADJUSTED LEDGER + PNG</span>
+            <a href="body-count.html" class="bg-[#09090B] hover:bg-[#DC2626] text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase px-4 py-2 border border-[#3F3F46] hover:border-[#DC2626] transition">
+              OPEN TOOL
+            </a>
+          </div>
+        </article>
+
+        <!-- Module 3 -->
+        <article class="border border-[#27272A] hover:border-[#3F3F46] bg-[#121215] p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between font-mono-tech text-xs">
+              <span class="text-[#DC2626] font-bold">MODULE 03</span>
+              <span class="text-[#71717A] border border-[#27272A] px-2 py-0.5">IPC SEC 3/4</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#F4F4F5]">
+              Satirical Dowry &amp; Jail Risk Calculator
+            </h3>
+            <p class="text-sm text-[#A1A1AA] leading-relaxed">
+              Satirizes regressive marriage demands by computing hypothetical gift valuations alongside statutory prison risk under the Dowry Prohibition Act, 1961.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#27272A] flex items-center justify-between">
+            <span class="font-mono-tech text-[11px] text-[#71717A]">PURPOSE: LEGAL AWARENESS SATIRE</span>
+            <a href="dowry.html" class="bg-[#09090B] hover:bg-[#DC2626] text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase px-4 py-2 border border-[#3F3F46] hover:border-[#DC2626] transition">
+              OPEN TOOL
+            </a>
+          </div>
+        </article>
+
+        <!-- Module 4 -->
+        <article class="border border-[#27272A] hover:border-[#3F3F46] bg-[#121215] p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between font-mono-tech text-xs">
+              <span class="text-[#DC2626] font-bold">MODULE 04</span>
+              <span class="text-[#71717A] border border-[#27272A] px-2 py-0.5">EXIT LIABILITY</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#F4F4F5]">
+              Alimony Settlement Damage Calculator
+            </h3>
+            <p class="text-sm text-[#A1A1AA] leading-relaxed">
+              Models worst-case separation settlements based on income disparity, marriage duration, property ownership, and domestic dispute frequency.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#27272A] flex items-center justify-between">
+            <span class="font-mono-tech text-[11px] text-[#71717A]">OUTPUT: SETTLEMENT BREAKDOWN</span>
+            <a href="alimony.html" class="bg-[#09090B] hover:bg-[#DC2626] text-[#F4F4F5] font-mono-tech text-xs font-bold uppercase px-4 py-2 border border-[#3F3F46] hover:border-[#DC2626] transition">
+              OPEN TOOL
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#27272A] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-tech text-xs text-[#71717A]">
+      <div>
+        MERI WALI ALAG H // SATIRICAL RELATIONSHIP RISK SUITE
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <a href="methodology.html" class="hover:text-[#F4F4F5] underline underline-offset-4">Methodology &amp; Legal Disclaimer</a>
+        <a href="sitemap.xml" class="hover:text-[#F4F4F5] underline underline-offset-4">Sitemap</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    (function() {
+      const stages = {
+        talking: {
+          code: 'RECOMMENDED PROTOCOL: MOD_01 // RED FLAG ANALYZER',
+          text: 'High reply latency combined with selective story visibility indicates active roster management. Run a 19-point behavioral telemetry scan before investing further bandwidth.',
+          formula: 'Primary Weighting: Ghosting Latency (max 41 pts) + Gaslight Index (max 35 pts)',
+          href: 'red-flag.html'
+        },
+        history: {
+          code: 'RECOMMENDED PROTOCOL: MOD_02 // BODY COUNT AUDITOR',
+          text: 'When past timelines rely on technicalities like unlabelled talking stages or holiday amnesia, run a forensic multiplier audit to uncover the adjusted ledger count.',
+          formula: 'Formula: Claimed Count x Loophole Multiplier + Active Alibi Penalties',
+          href: 'body-count.html'
+        },
+        rishta: {
+          code: 'RECOMMENDED PROTOCOL: MOD_03 // ANTI-DOWRY LEGAL CALCULATOR',
+          text: 'Demanding vehicles, cash, or gold under the guise of wedding gifts is a punishable offense under the Dowry Prohibition Act, 1961. Model the hypothetical demand and statutory prison risk.',
+          formula: 'Statutory Reference: IPC Section 498A & Dowry Prohibition Act Sec 3/4',
+          href: 'dowry.html'
+        },
+        divorce: {
+          code: 'RECOMMENDED PROTOCOL: MOD_04 // ALIMONY SETTLEMENT CALCULATOR',
+          text: 'Evaluate financial exposure across income differentials, property title ownership, custody obligations, and dispute penalties before entering high-risk commitments.',
+          formula: 'Model Inputs: Monthly Net Differential x Duration Factor + Asset Surcharges',
+          href: 'alimony.html'
+        }
+      };
+
+      const buttons = document.querySelectorAll('.triage-btn');
+      const codeEl = document.getElementById('triage-rec-code');
+      const textEl = document.getElementById('triage-rec-text');
+      const formulaEl = document.getElementById('triage-rec-formula');
+      const linkEl = document.getElementById('triage-rec-link');
+
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => {
+            b.classList.remove('border-[#DC2626]');
+            b.classList.add('border-[#27272A]');
+            b.querySelector('div').classList.remove('text-[#DC2626]');
+            b.querySelector('div').classList.add('text-[#A1A1AA]');
+          });
+          btn.classList.remove('border-[#27272A]');
+          btn.classList.add('border-[#DC2626]');
+          btn.querySelector('div').classList.remove('text-[#A1A1AA]');
+          btn.querySelector('div').classList.add('text-[#DC2626]');
+
+          const data = stages[btn.dataset.stage];
+          if (data) {
+            codeEl.textContent = data.code;
+            textEl.textContent = data.text;
+            formulaEl.textContent = data.formula;
+            linkEl.href = data.href;
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

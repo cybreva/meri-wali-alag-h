@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satirical Alimony & Settlement Damage Calculator | Meri Wali Alag H</title>
+  <meta name="description" content="Estimate hypothetical separation settlements based on income differential, marriage duration, property ownership, and domestic dispute frequency." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://meriwalialagh.vercel.app/alimony.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meri Wali Alag H" />
+  <meta property="og:title" content="Satirical Alimony & Settlement Damage Calculator | Meri Wali Alag H" />
+  <meta property="og:description" content="Estimate hypothetical separation settlements based on income differential, marriage duration, property ownership, and domestic dispute frequency." />
+  <meta property="og:url" content="https://meriwalialagh.vercel.app/alimony.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Satirical Alimony & Settlement Damage Calculator | Meri Wali Alag H" />
+  <meta name="twitter:description" content="Estimate hypothetical separation settlements based on income differential, marriage duration, property ownership, and domestic dispute frequency." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Satirical Alimony Calculator - Meri Wali Alag H",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "All",
+    "url": "https://meriwalialagh.vercel.app/alimony.html",
+    "description": "Satirical financial survival and settlement damage calculator for entertainment purposes."
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="suite.css" />
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-[#DC2626] selection:text-white">
+
+  <!-- Mobile Right-Side Drawer Toggle -->
+  <div class="lg:hidden fixed top-0 right-0 z-50 p-3">
+    <button type="button" id="mobile-nav-toggle" aria-label="Toggle Navigation"
+      class="bg-[#121215] border border-[#3F3F46] text-[#F4F4F5] font-mono-tech text-xs font-bold px-3 py-2 uppercase tracking-wider">
+      MENU [+]
+    </button>
+  </div>
+
+  <!-- Right-Side Fixed Navigation Rail -->
+  <aside id="right-nav-rail" class="right-nav-rail" aria-label="Primary Suite Navigation">
+    <div>
+      <div class="p-4 border-b border-[#27272A] bg-[#09090B]">
+        <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[#DC2626] font-bold">
+          SATIRE RISK SUITE
+        </div>
+        <a href="index.html" class="block font-mono-tech text-base font-extrabold tracking-tight text-[#F4F4F5] mt-1 no-underline">
+          MERI WALI ALAG H
+        </a>
+        <div class="font-mono-tech text-[10px] text-[#71717A] mt-1">
+          CLIENT-SIDE ENGINE // 0 API
+        </div>
+      </div>
+      <nav class="flex flex-col">
+        
+        <a href="index.html" class="nav-link-item">
+          <span>00 // SUITE HUB</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">HOME</span>
+        </a>
+        <a href="red-flag.html" class="nav-link-item">
+          <span>01 // RED FLAG AUDIT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">TOXICITY</span>
+        </a>
+        <a href="body-count.html" class="nav-link-item">
+          <span>02 // BODY COUNT</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">LEDGER</span>
+        </a>
+        <a href="dowry.html" class="nav-link-item">
+          <span>03 // DOWRY RATE</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">IPC 498A</span>
+        </a>
+        <a href="alimony.html" class="nav-link-item active">
+          <span>04 // ALIMONY CALC</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DAMAGE</span>
+        </a>
+        <a href="methodology.html" class="nav-link-item">
+          <span>05 // METHODOLOGY</span>
+          <span class="text-[10px] text-[#71717A] border border-[#27272A] px-1.5 py-0.5">DOCS</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-[#27272A] bg-[#09090B] space-y-2">
+      <div class="font-mono-tech text-[10px] text-[#A1A1AA] uppercase">
+        PRIVACY GUARANTEE
+      </div>
+      <p class="font-mono-tech text-[11px] text-[#71717A] leading-relaxed">
+        All calculations execute locally in browser memory. Zero cookies, zero tracking, zero server uploads.
+      </p>
+    </div>
+  </aside>
+
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-nav-toggle');
+      const rail = document.getElementById('right-nav-rail');
+      if (toggleBtn && rail) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = rail.classList.toggle('open');
+          toggleBtn.textContent = isOpen ? 'CLOSE [X]' : 'MENU [+]';
+        });
+      }
+    })();
+  </script>
+
+
+  <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <main class="max-w-5xl w-full mx-auto px-4 sm:px-8 py-8 space-y-6">
+
+    <!-- Header -->
+    <section class="border border-[#27272A] bg-[#121215] p-5 sm:p-6 space-y-2">
+      <div class="font-mono-tech text-xs uppercase tracking-widest text-[#DC2626] font-bold">
+        MOD_04 // POST-MARRIAGE EXIT LIABILITY SIMULATOR
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F4F4F5]">
+        Satirical Alimony &amp; Settlement Calculator
+      </h1>
+      <p class="text-sm text-[#A1A1AA] max-w-2xl">
+        Models hypothetical one-time settlement figures and post-divorce financial survival rates using income disparity, marriage duration, and property ownership variables.
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left Form -->
+      <div class="lg:col-span-7 bg-[#121215] border border-[#27272A] p-6 space-y-5">
+        <div class="flex items-center justify-between border-b border-[#27272A] pb-3">
+          <h2 class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#F4F4F5]">
+            MARRIAGE &amp; FINANCIAL INPUTS
+          </h2>
+          <span class="font-mono-tech text-xs text-[#71717A]">INR MODEL</span>
+        </div>
+
+        <form id="alimony-form" onsubmit="event.preventDefault();" class="space-y-5">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="myIncome" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Your Monthly Income (INR)
+              </label>
+              <input type="number" id="myIncome" value="120000" min="0" step="5000"
+                class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateAlimony()" />
+            </div>
+
+            <div>
+              <label for="partnerIncome" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Partner Monthly Income (INR)
+              </label>
+              <input type="number" id="partnerIncome" value="30000" min="0" step="5000"
+                class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateAlimony()" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-[#09090B] border border-[#27272A] p-3.5 space-y-2">
+              <div class="flex justify-between font-mono-tech text-xs uppercase">
+                <span class="text-[#A1A1AA]">Marriage Duration:</span>
+                <span id="yearsVal" class="text-[#F4F4F5] font-bold">5 Years</span>
+              </div>
+              <input type="range" id="marriageYears" min="1" max="40" value="5" class="sharp-slider"
+                oninput="document.getElementById('yearsVal').innerText = this.value + ' Years'; calculateAlimony();" />
+              <div class="flex justify-between font-mono-tech text-[10px] text-[#71717A]">
+                <span>1 Yr</span>
+                <span>20 Yrs</span>
+                <span>40 Yrs</span>
+              </div>
+            </div>
+
+            <div>
+              <label for="propertyOwner" class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-1.5">
+                Primary Property Ownership
+              </label>
+              <select id="propertyOwner" class="w-full bg-[#09090B] border border-[#27272A] py-2.5 px-3 text-sm text-[#F4F4F5] font-mono-tech focus:outline-none focus:border-[#F4F4F5]"
+                onchange="calculateAlimony()">
+                <option value="me">Solely in Your Name</option>
+                <option value="partner">Solely in Partner Name</option>
+                <option value="joint">Joint Ownership (50/50)</option>
+                <option value="rented">Rented / Zero Real Estate</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-[#09090B] border border-[#27272A] p-3.5">
+              <label class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-2">
+                Dependents (Kids / Pets)
+              </label>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="adjustCounter('kids', -1)" class="w-9 h-9 bg-[#121215] hover:bg-[#18181C] font-mono-tech font-bold border border-[#3F3F46] cursor-pointer">-</button>
+                <span id="kidsCount" class="font-mono-tech text-lg font-extrabold text-[#F4F4F5] w-8 text-center">1</span>
+                <button type="button" onclick="adjustCounter('kids', 1)" class="w-9 h-9 bg-[#121215] hover:bg-[#18181C] font-mono-tech font-bold border border-[#3F3F46] cursor-pointer">+</button>
+                <span class="font-mono-tech text-[11px] text-[#71717A]">Custody Allowance</span>
+              </div>
+            </div>
+
+            <div class="bg-[#09090B] border border-[#27272A] p-3.5">
+              <label class="block font-mono-tech text-xs uppercase text-[#A1A1AA] mb-2">
+                Anniversary Lapse Liability
+              </label>
+              <div class="grid grid-cols-2 gap-2 font-mono-tech text-xs">
+                <label class="flex items-center gap-2 p-2 border border-[#27272A] bg-[#121215] cursor-pointer">
+                  <input type="radio" name="anniversary" value="me" checked onchange="calculateAlimony()" />
+                  <span>You Forgot</span>
+                </label>
+                <label class="flex items-center gap-2 p-2 border border-[#27272A] bg-[#121215] cursor-pointer">
+                  <input type="radio" name="anniversary" value="partner" onchange="calculateAlimony()" />
+                  <span>Partner Forgot</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#09090B] border border-[#27272A] p-3.5 space-y-2">
+            <div class="flex justify-between font-mono-tech text-xs uppercase">
+              <span class="text-[#A1A1AA]">Daily Domestic Drama Intensity:</span>
+              <span id="dramaLabel" class="text-[#DC2626] font-bold">Medium Serial Drama</span>
+            </div>
+            <input type="range" id="dramaLevel" min="1" max="3" value="2" step="1" class="sharp-slider"
+              oninput="updateDramaText(this.value); calculateAlimony();" />
+            <div class="flex justify-between font-mono-tech text-[10px] text-[#71717A]">
+              <span>1: Mild</span>
+              <span>2: Moderate</span>
+              <span>3: Severe</span>
+            </div>
+          </div>
+
+          <div class="bg-[#09090B] border border-[#27272A] p-3.5 space-y-2">
+            <div class="flex justify-between font-mono-tech text-xs uppercase">
+              <span class="text-[#A1A1AA]">Arguments Won Per Week (Ego Surcharge):</span>
+              <span id="argVal" class="text-[#F4F4F5] font-bold">2 / 10</span>
+            </div>
+            <input type="range" id="argsWon" min="0" max="10" value="2" class="sharp-slider"
+              oninput="document.getElementById('argVal').innerText = this.value + ' / 10'; calculateAlimony();" />
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button type="button" onclick="calculateAlimony(true)"
+              class="flex-1 bg-[#DC2626] hover:bg-[#B91C1C] font-mono-tech font-extrabold py-3.5 px-6 border border-[#DC2626] text-white uppercase text-xs tracking-wider cursor-pointer">
+              CALCULATE SETTLEMENT DAMAGE
+            </button>
+            <button type="button" onclick="surrenderEverything()"
+              class="bg-[#09090B] hover:bg-[#18181C] border border-[#3F3F46] text-[#A1A1AA] hover:text-[#F4F4F5] font-mono-tech font-bold py-3.5 px-4 uppercase text-xs cursor-pointer">
+              MAX STRESS TEST
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Right Output -->
+      <div class="lg:col-span-5 space-y-5">
+
+        <div class="bg-[#121215] border-2 border-[#DC2626] p-6 space-y-3">
+          <div class="font-mono-tech text-xs uppercase font-bold tracking-wider text-[#DC2626]">
+            ESTIMATED ONE-TIME SETTLEMENT
+          </div>
+          <div id="totalAlimony" class="font-mono-tech text-3xl sm:text-4xl font-extrabold text-[#F4F4F5]">
+            INR 0
+          </div>
+          <div class="font-mono-tech text-xs text-[#A1A1AA]" id="monthlyEquivalent">
+            Monthly Equivalent: INR 0 / month
+          </div>
+
+          <div class="pt-4 border-t border-[#27272A] space-y-1.5">
+            <div class="flex justify-between items-center font-mono-tech text-xs font-bold">
+              <span class="text-[#A1A1AA]">FINANCIAL SURVIVAL RATE:</span>
+              <span id="survivalPercentage" class="text-[#16A34A]">100%</span>
+            </div>
+            <div class="w-full bg-[#09090B] h-3 border border-[#27272A]">
+              <div id="survivalBar" class="bg-[#16A34A] h-full" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[#121215] border border-[#27272A] p-5 space-y-3">
+          <h3 class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#F4F4F5] border-b border-[#27272A] pb-2">
+            SETTLEMENT INVOICE BREAKDOWN
+          </h3>
+          <div class="space-y-2 font-mono-tech text-xs">
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Base Maintenance</span>
+              <span id="baseAmount" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Domestic Drama Surcharge</span>
+              <span id="dramaTax" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Anniversary Lapse Penalty</span>
+              <span id="anniversaryFine" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-[#27272A]">
+              <span class="text-[#A1A1AA]">Dependent Custody Allowance</span>
+              <span id="petKidCost" class="font-bold text-[#F4F4F5]">INR 0</span>
+            </div>
+            <div class="flex justify-between py-1">
+              <span class="text-[#A1A1AA]">Arguments Won Ego Tax</span>
+              <span id="egoTax" class="font-bold text-[#DC2626]">INR 0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[#121215] border-l-4 border-l-[#DC2626] border border-[#27272A] p-5 space-y-3">
+          <div class="font-mono-tech text-xs font-bold text-[#DC2626] uppercase">
+            UNOFFICIAL TRIBUNAL VERDICT
+          </div>
+          <p id="sarcasticAdvice" class="text-sm text-[#F4F4F5] leading-relaxed">
+            "Loading..."
+          </p>
+          <div class="bg-[#09090B] p-3 border border-[#27272A]">
+            <div class="font-mono-tech text-[10px] uppercase font-bold text-[#71717A] mb-1">NON-MONETARY TERMS:</div>
+            <div id="assetSplitting" class="font-mono-tech text-xs text-[#A1A1AA]">-</div>
+          </div>
+        </div>
+
+        <button type="button" onclick="copySettlementSummary()"
+          class="w-full bg-[#121215] hover:bg-[#18181C] text-[#F4F4F5] font-mono-tech text-xs font-bold py-3 px-4 border border-[#3F3F46] uppercase cursor-pointer">
+          COPY VERDICT SUMMARY
+        </button>
+      </div>
+    </div>
+
+    <footer class="border-t border-[#27272A] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-tech text-xs text-[#71717A]">
+      <div>MERI WALI ALAG H // MOD_04 ALIMONY SETTLEMENT SIMULATOR</div>
+      <a href="methodology.html" class="hover:text-[#F4F4F5] underline underline-offset-4">Parody &amp; Formula Details</a>
+    </footer>
+  </main>
+
+  <script>
+    let kidsCount = 1;
+    const dramaTexts = {
+      "1": "Mild Dissatisfaction",
+      "2": "Medium Serial Drama",
+      "3": "Maximum Courtroom Escalation"
+    };
+
+    function updateDramaText(val) {
+      document.getElementById('dramaLabel').innerText = dramaTexts[val];
+    }
+
+    function adjustCounter(type, change) {
+      if (type === 'kids') {
+        kidsCount = Math.max(0, kidsCount + change);
+        document.getElementById('kidsCount').innerText = kidsCount;
+        calculateAlimony();
+      }
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = "bg-[#121215] border border-[#F4F4F5] text-[#F4F4F5] font-mono-tech text-xs px-4 py-2.5";
+      toast.textContent = msg;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 2500);
+    }
+
+    function calculateAlimony(isExplicitClick = false) {
+      const myIncome = parseFloat(document.getElementById('myIncome').value) || 0;
+      const partnerIncome = parseFloat(document.getElementById('partnerIncome').value) || 0;
+      const years = parseInt(document.getElementById('marriageYears').value, 10) || 1;
+      const propertyOwner = document.getElementById('propertyOwner').value;
+      const dramaLevel = parseInt(document.getElementById('dramaLevel').value, 10) || 1;
+      const argsWon = parseInt(document.getElementById('argsWon').value, 10) || 0;
+      const forgotAnniversary = document.querySelector('input[name="anniversary"]:checked').value;
+
+      const netIncomeDiff = Math.max(0, myIncome - partnerIncome);
+      let baseOneTime = netIncomeDiff * 12 * (years * 0.25);
+      if (baseOneTime <= 0) baseOneTime = myIncome * 2;
+
+      const dramaMultiplier = dramaLevel === 1 ? 0.05 : (dramaLevel === 2 ? 0.25 : 0.55);
+      const dramaTax = baseOneTime * dramaMultiplier;
+      const anniversaryFine = (forgotAnniversary === 'me') ? 150000 + (years * 10000) : 0;
+      const petKidCost = kidsCount * 350000;
+      const egoTax = argsWon * 50000 * (years * 0.5);
+
+      if (propertyOwner === 'me') baseOneTime += 500000;
+      else if (propertyOwner === 'joint') baseOneTime += 250000;
+
+      const totalAlimony = Math.round(baseOneTime + dramaTax + anniversaryFine + petKidCost + egoTax);
+      const monthlyPayout = Math.round(totalAlimony / (years * 12));
+
+      document.getElementById('totalAlimony').innerText = 'INR ' + totalAlimony.toLocaleString('en-IN');
+      document.getElementById('monthlyEquivalent').innerText = `Monthly Equivalent: INR ${monthlyPayout.toLocaleString('en-IN')} / month`;
+
+      document.getElementById('baseAmount').innerText = 'INR ' + Math.round(baseOneTime).toLocaleString('en-IN');
+      document.getElementById('dramaTax').innerText = 'INR ' + Math.round(dramaTax).toLocaleString('en-IN');
+      document.getElementById('anniversaryFine').innerText = 'INR ' + Math.round(anniversaryFine).toLocaleString('en-IN');
+      document.getElementById('petKidCost').innerText = 'INR ' + Math.round(petKidCost).toLocaleString('en-IN');
+      document.getElementById('egoTax').innerText = 'INR ' + Math.round(egoTax).toLocaleString('en-IN');
+
+      const annualIncome = myIncome * 12;
+      const survivalRate = Math.max(5, Math.min(100, Math.round(100 - (totalAlimony / (annualIncome + 1)) * 25)));
+
+      const survivalBar = document.getElementById('survivalBar');
+      const survivalText = document.getElementById('survivalPercentage');
+      survivalBar.style.width = survivalRate + '%';
+      survivalText.innerText = survivalRate + '%';
+
+      if (survivalRate < 30) {
+        survivalBar.className = "bg-[#DC2626] h-full";
+        survivalText.className = "text-[#DC2626] font-bold";
+      } else if (survivalRate < 60) {
+        survivalBar.className = "bg-[#D97706] h-full";
+        survivalText.className = "text-[#D97706] font-bold";
+      } else {
+        survivalBar.className = "bg-[#16A34A] h-full";
+        survivalText.className = "text-[#16A34A] font-bold";
+      }
+
+      let advice = "";
+      let splitTerms = "";
+      if (myIncome < partnerIncome) {
+        advice = "Partner earns more than you. Under income parity rules, you may actually qualify for maintenance.";
+        splitTerms = "Terms: Primary vehicle goes to you; shared streaming accounts divided 50/50.";
+      } else if (totalAlimony > 5000000) {
+        advice = "Severe financial exposure detected. Liquidate non-essential assets immediately before filing.";
+        splitTerms = "Terms: Partner retains real estate and gold; you retain personal laptop and peace of mind.";
+      } else if (totalAlimony > 1500000) {
+        advice = "Substantial settlement liability. Consider mediation before escalating to contested litigation.";
+        splitTerms = "Terms: 80% savings transfer; mutual custody of household pets.";
+      } else {
+        advice = "Manageable settlement exposure. Expect temporary discretionary budget cuts for 12 months.";
+        splitTerms = "Terms: Household appliances split evenly; zero ongoing alimony.";
+      }
+
+      document.getElementById('sarcasticAdvice').innerText = `"${advice}"`;
+      document.getElementById('assetSplitting').innerText = splitTerms;
+
+      if (isExplicitClick) {
+        showToast("Settlement damage calculated.");
+      }
+    }
+
+    function surrenderEverything() {
+      document.getElementById('myIncome').value = 500000;
+      document.getElementById('partnerIncome').value = 0;
+      document.getElementById('marriageYears').value = 15;
+      document.getElementById('yearsVal').innerText = '15 Years';
+      document.getElementById('dramaLevel').value = 3;
+      updateDramaText(3);
+      document.getElementById('argsWon').value = 10;
+      document.getElementById('argVal').innerText = '10 / 10';
+      showToast("Maximum stress scenario applied.");
+      calculateAlimony();
+    }
+
+    function copySettlementSummary() {
+      const total = document.getElementById('totalAlimony').innerText;
+      const advice = document.getElementById('sarcasticAdvice').innerText;
+      const textToCopy = `MERI WALI ALAG H // ALIMONY REPORT\nEstimated Settlement: ${total}\nVerdict: ${advice}`;
+      const el = document.createElement('textarea');
+      el.value = textToCopy;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+      showToast("Verdict copied to clipboard.");
+    }
+
+    window.onload = function() { calculateAlimony(); };
+  </script>
+</body>
+</html>
